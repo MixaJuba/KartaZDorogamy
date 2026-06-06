@@ -1,0 +1,160 @@
+{
+  "package": "AllRoad Gemini handoff",
+  "generated_for": "Березнівський район / Berezne area forest-field tracks and trails",
+  "data_license_note": "Derived from OpenStreetMap data via Overpass. Keep OpenStreetMap attribution in the map UI.",
+  "important_warning": "These are OSM-mapped baseline roads/tracks/paths, not a guarantee that every real newly cut or overgrown path exists in the data.",
+  "recommended_first_layer": "inside_boundary_priority_field_check",
+  "recommended_wider_buffer_layer": "raion_priority_field_check",
+  "recommended_boundary_layer": "bereznivskyi_historic_raion_boundary",
+  "layers": [
+    {
+      "id": "bereznivskyi_historic_raion_boundary",
+      "title": "Межа колишнього Березнівського району",
+      "file": "data/bereznivskyi_historic_raion_boundary.min.geojson",
+      "feature_count": 2,
+      "bounds_wgs84": [
+        26.449217,
+        50.739765,
+        27.256846,
+        51.185084
+      ],
+      "style": {
+        "color": "#2563eb",
+        "weight": 3,
+        "opacity": 0.95,
+        "fillColor": "#2563eb",
+        "fillOpacity": 0.04,
+        "dashArray": "10 6"
+      },
+      "purpose": "Historic OSM boundary outline used to show the working district perimeter on the map."
+    },
+    {
+      "id": "inside_boundary_priority_field_check",
+      "title": "У межі району: лісові/польові дороги + стежки",
+      "file": "data/inside_boundary_priority_field_check.min.geojson",
+      "feature_count": 1626,
+      "bounds_wgs84": [
+        26.442836,
+        50.733165,
+        27.316201,
+        51.166394
+      ],
+      "style": {
+        "color": "#facc15",
+        "weight": 2.8,
+        "opacity": 0.95
+      },
+      "purpose": "Same as priority layer, but filtered to the historic Bereznivskyi Raion boundary."
+    },
+    {
+      "id": "inside_boundary_tracks_forest_field_roads",
+      "title": "У межі району: колії / track",
+      "file": "data/inside_boundary_tracks_forest_field_roads.min.geojson",
+      "feature_count": 1227,
+      "bounds_wgs84": [
+        26.442836,
+        50.733165,
+        27.316201,
+        51.166394
+      ],
+      "style": {
+        "color": "#f97316",
+        "weight": 2.6,
+        "opacity": 0.9
+      },
+      "purpose": "Forest/field track lines filtered to the historic Bereznivskyi Raion boundary."
+    },
+    {
+      "id": "inside_boundary_paths_trails_footways",
+      "title": "У межі району: стежки / path / footway",
+      "file": "data/inside_boundary_paths_trails_footways.min.geojson",
+      "feature_count": 399,
+      "bounds_wgs84": [
+        26.533057,
+        50.774552,
+        27.217824,
+        51.159368
+      ],
+      "style": {
+        "color": "#22c55e",
+        "weight": 2.2,
+        "opacity": 0.95,
+        "dashArray": "4 5"
+      },
+      "purpose": "Path/footway/trail lines filtered to the historic Bereznivskyi Raion boundary."
+    },
+    {
+      "id": "raion_priority_field_check",
+      "title": "Головний шар: лісові/польові дороги + стежки",
+      "file": "data/raion_priority_field_check.min.geojson",
+      "feature_count": 5534,
+      "bounds_wgs84": [
+        25.959681,
+        50.679122,
+        27.636112,
+        51.402673
+      ],
+      "style": {
+        "color": "#facc15",
+        "weight": 2.8,
+        "opacity": 0.95
+      },
+      "purpose": "Use this first. It combines mapped tracks, paths, footways, unpaved/private/unknown lines for field checks."
+    },
+    {
+      "id": "raion_tracks_forest_field_roads",
+      "title": "Лісові та польові колії / track",
+      "file": "data/raion_tracks_forest_field_roads.min.geojson",
+      "feature_count": 4202,
+      "bounds_wgs84": [
+        25.959681,
+        50.679122,
+        27.636112,
+        51.402673
+      ],
+      "style": {
+        "color": "#f97316",
+        "weight": 2.6,
+        "opacity": 0.9
+      },
+      "purpose": "Mapped OSM highway=track and similar field/forest vehicle lines."
+    },
+    {
+      "id": "raion_paths_trails_footways",
+      "title": "Стежки / paths / footways",
+      "file": "data/raion_paths_trails_footways.min.geojson",
+      "feature_count": 1323,
+      "bounds_wgs84": [
+        26.04326,
+        50.696173,
+        27.473205,
+        51.353718
+      ],
+      "style": {
+        "color": "#22c55e",
+        "weight": 2.2,
+        "opacity": 0.95,
+        "dashArray": "4 5"
+      },
+      "purpose": "Mapped OSM highway=path/footway/bridleway/cycleway-like trails."
+    },
+    {
+      "id": "berezne_priority_field_check",
+      "title": "Менший тестовий шар навколо Березного",
+      "file": "data/berezne_priority_field_check.min.geojson",
+      "feature_count": 1100,
+      "bounds_wgs84": [
+        26.418623,
+        50.870494,
+        27.187116,
+        51.148051
+      ],
+      "style": {
+        "color": "#facc15",
+        "weight": 2.8,
+        "opacity": 0.95
+      },
+      "purpose": "Small local test layer if the full raion file is too heavy for the editor."
+    }
+  ]
+}

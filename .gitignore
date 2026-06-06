@@ -1,0 +1,10 @@
+.planet-notebooks-sparse/
+__pycache__/
+*.pyc
+server.out.log
+server.err.log
+*.overpass.json
+data/bereznivskyi_raion_all_paths.geojson
+gemini_handoff_allroad.zip
+.DS_Store
+Thumbs.db

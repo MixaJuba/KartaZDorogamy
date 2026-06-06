@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berezne OSM roads/tracks baseline</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    html, body, #map {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .panel {
+      position: absolute;
+      z-index: 1000;
+      top: 12px;
+      left: 12px;
+      width: 300px;
+      max-width: calc(100vw - 24px);
+      background: rgba(18, 24, 32, 0.92);
+      color: #f5f7fb;
+      padding: 12px;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .panel h1 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+    .panel p {
+      margin: 6px 0;
+      font-size: 12px;
+      color: #c9d2df;
+    }
+    .toggles {
+      display: grid;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .swatch {
+      display: inline-block;
+      width: 22px;
+      height: 4px;
+      border-radius: 3px;
+    }
+    .stats {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 12px;
+      color: #dbe7f5;
+    }
+    .leaflet-popup-content {
+      font-size: 12px;
+      line-height: 1.35;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <section class="panel">
+    <h1>Berezne OSM roads/tracks baseline</h1>
+    <p>Це вже нанесені в OpenStreetMap дороги, tracks, service roads і paths. Жовті/супутникові candidates треба шукати там, де цього шару немає.</p>
+    <div class="toggles">
+      <label><input type="checkbox" data-kind="mapped_road" checked><span class="swatch" style="background:#ffffff"></span> roads / streets</label>
+      <label><input type="checkbox" data-kind="mapped_track" checked><span class="swatch" style="background:#f2c94c"></span> tracks / forest-field roads</label>
+      <label><input type="checkbox" data-kind="mapped_path" checked><span class="swatch" style="background:#56ccf2"></span> paths / footways</label>
+      <label><input type="checkbox" data-kind="mapped_unpaved" checked><span class="swatch" style="background:#d98032"></span> unpaved / ground / gravel</label>
+      <label><input type="checkbox" data-kind="mapped_other" checked><span class="swatch" style="background:#bdbdbd"></span> other mapped lines</label>
+      <label><input type="checkbox" data-kind="restricted_or_private" checked><span class="swatch" style="background:#eb5757"></span> restricted/private</label>
+    </div>
+    <div id="stats" class="stats">Loading...</div>
+  </section>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const map = L.map('map', { preferCanvas: true }).setView([51.01953, 26.75754], 12);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    const styleByKind = {
+      mapped_road: { color: '#ffffff', weight: 2.4, opacity: 0.92 },
+      mapped_track: { color: '#f2c94c', weight: 2.8, opacity: 0.95 },
+      mapped_path: { color: '#56ccf2', weight: 1.8, opacity: 0.86, dashArray: '4 5' },
+      mapped_unpaved: { color: '#d98032', weight: 2.5, opacity: 0.9 },
+      mapped_other: { color: '#bdbdbd', weight: 1.8, opacity: 0.75 },
+      restricted_or_private: { color: '#eb5757', weight: 2.8, opacity: 0.95, dashArray: '8 4' }
+    };
+
+    const layersByKind = {};
+    let allFeatures = [];
+
+    function popup(feature) {
+      const p = feature.properties || {};
+      return `
+        <b>${p.name || '(unnamed)'}</b><br>
+        highway: ${p.highway || '-'}<br>
+        surface: ${p.surface || '-'}<br>
+        tracktype: ${p.tracktype || '-'}<br>
+        access: ${p.access || '-'}<br>
+        osm_id: ${p.osm_id}
+      `;
+    }
+
+    function updateStats() {
+      const counts = {};
+      allFeatures.forEach((f) => {
+        const kind = (f.properties && f.properties.confidence_hint) || 'mapped_other';
+        counts[kind] = (counts[kind] || 0) + 1;
+      });
+      const total = allFeatures.length;
+      document.getElementById('stats').innerHTML = `
+        features: <b>${total}</b><br>
+        roads: ${counts.mapped_road || 0},
+        tracks: ${counts.mapped_track || 0},
+        paths: ${counts.mapped_path || 0},
+        unpaved: ${counts.mapped_unpaved || 0}
+      `;
+    }
+
+    function rebuildLayers() {
+      Object.values(layersByKind).forEach((layer) => map.removeLayer(layer));
+      Object.keys(layersByKind).forEach((key) => delete layersByKind[key]);
+
+      allFeatures.forEach((feature) => {
+        const kind = (feature.properties && feature.properties.confidence_hint) || 'mapped_other';
+        if (!layersByKind[kind]) {
+          layersByKind[kind] = L.geoJSON(null, {
+            style: () => styleByKind[kind] || styleByKind.mapped_other,
+            onEachFeature: (f, layer) => layer.bindPopup(popup(f))
+          });
+        }
+        layersByKind[kind].addData(feature);
+      });
+
+      document.querySelectorAll('input[data-kind]').forEach((input) => {
+        const layer = layersByKind[input.dataset.kind];
+        if (layer && input.checked) layer.addTo(map);
+      });
+    }
+
+    document.querySelectorAll('input[data-kind]').forEach((input) => {
+      input.addEventListener('change', () => {
+        const layer = layersByKind[input.dataset.kind];
+        if (!layer) return;
+        if (input.checked) layer.addTo(map);
+        else map.removeLayer(layer);
+      });
+    });
+
+    fetch('../data/osm_berezne_roads_tracks.geojson')
+      .then((response) => response.json())
+      .then((geojson) => {
+        allFeatures = geojson.features || [];
+        rebuildLayers();
+        updateStats();
+        const combined = L.geoJSON(geojson);
+        map.fitBounds(combined.getBounds(), { padding: [20, 20] });
+      })
+      .catch((error) => {
+        document.getElementById('stats').textContent = `Failed to load GeoJSON: ${error.message}`;
+      });
+  </script>
+</body>
+</html>
+

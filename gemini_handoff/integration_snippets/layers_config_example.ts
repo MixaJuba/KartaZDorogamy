@@ -1,0 +1,38 @@
+export const allRoadLayers = [
+  {
+    id: "bereznivskyi_historic_raion_boundary",
+    title: "Межа Березнівського району",
+    subtitle: "historic OSM boundary, relation 1740946",
+    type: "geojson-boundary",
+    url: "/data/bereznivskyi_historic_raion_boundary.min.geojson",
+    color: "#2563eb",
+    enabledByDefault: true,
+  },
+  {
+    id: "inside_boundary_priority_field_check",
+    title: "У межі району: дороги + стежки",
+    subtitle: "OSM baseline всередині історичної межі",
+    type: "geojson-line",
+    url: "/data/inside_boundary_priority_field_check.min.geojson",
+    color: "#facc15",
+    enabledByDefault: true,
+  },
+  {
+    id: "inside_boundary_tracks_forest_field_roads",
+    title: "У межі району: колії",
+    subtitle: "highway=track та схожі проїзні лінії",
+    type: "geojson-line",
+    url: "/data/inside_boundary_tracks_forest_field_roads.min.geojson",
+    color: "#f97316",
+    enabledByDefault: false,
+  },
+  {
+    id: "inside_boundary_paths_trails_footways",
+    title: "У межі району: стежки",
+    subtitle: "path, footway, bridleway",
+    type: "geojson-line",
+    url: "/data/inside_boundary_paths_trails_footways.min.geojson",
+    color: "#22c55e",
+    enabledByDefault: false,
+  },
+];

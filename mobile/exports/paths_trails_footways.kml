@@ -1,0 +1,2828 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>paths_trails_footways</name>
+
+    <Style id="mapped_road">
+      <LineStyle>
+        <color>fffcfcfc</color>
+        <width>2.4</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="mapped_track">
+      <LineStyle>
+        <color>ff00d7ff</color>
+        <width>3.2</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="mapped_path">
+      <LineStyle>
+        <color>fff2cc56</color>
+        <width>2.2</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="mapped_unpaved">
+      <LineStyle>
+        <color>ff3290d9</color>
+        <width>3.0</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="restricted_or_private">
+      <LineStyle>
+        <color>ff5757eb</color>
+        <width>3.0</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="mapped_other">
+      <LineStyle>
+        <color>ffbdbdbd</color>
+        <width>2.0</width>
+      </LineStyle>
+    </Style>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 90238095<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7259965,50.9746011,0 26.7259032,50.9746098,0 26.7257299,50.9746482,0 26.7255987,50.9746688,0 26.7254208,50.9746954,0 26.7252428,50.9747190,0 26.7250226,50.9746954,0 26.7248118,50.9746718,0 26.7245355,50.9746216,0 26.7244946,50.9746169,0 26.7242164,50.9746096,0 26.7240687,50.9746060,0 26.7238462,50.9745964,0 26.7237732,50.9745927,0 26.7235699,50.9745710,0 26.7234164,50.9745529,0 26.7232476,50.9745323,0 26.7231574,50.9745190,0 26.7228529,50.9744352,0 26.7227339,50.9744026,0 26.7225862,50.9743627,0 26.7225133,50.9743458,0 26.7223848,50.9743289,0 26.7220107,50.9742057,0 26.7219444,50.9741816,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 90682327<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7259965,50.9746011,0 26.7259378,50.9746547,0 26.7258526,50.9747305,0 26.7257469,50.9748175,0 26.7256587,50.9748877,0 26.7255530,50.9749728,0 26.7254267,50.9750782,0 26.7253092,50.9751781,0 26.7251712,50.9752964,0 26.7250802,50.9753796,0 26.7249862,50.9754536,0 26.7249098,50.9755091,0 26.7248863,50.9755294,0 26.7248158,50.9755590,0 26.7246572,50.9756182,0 26.7245368,50.9756681,0 26.7244399,50.9757107,0 26.7243371,50.9757532,0 26.7243034,50.9757655,0 26.7242914,50.9757701,0 26.7241663,50.9757959,0 26.7241599,50.9757973,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 90693419<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7490488,51.0026111,0 26.7490778,51.0026158,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 90693421<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7492277,51.0026386,0 26.7492534,51.0026430,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 90693427<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7495253,51.0014244,0 26.7495071,51.0014689,0 26.7494960,51.0014961,0 26.7493682,51.0018084,0 26.7491795,51.0022692,0 26.7491721,51.0022873,0 26.7490488,51.0026111,0 26.7489754,51.0028063,0 26.7487434,51.0034315,0 26.7486890,51.0035682,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 90922084<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7523267,50.9975076,0 26.7524675,50.9975475,0 26.7525994,50.9975774,0 26.7529252,50.9976402,0 26.7529765,50.9976501,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 90922091<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7522707,50.9974773,0 26.7523267,50.9975076,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 90922092<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7518975,50.9973367,0 26.7522381,50.9974630,0 26.7522707,50.9974773,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95357202<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7547153,50.9948027,0 26.7537258,50.9946778,0 26.7536643,50.9947849,0 26.7532839,50.9947730,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95357203<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7529819,50.9950551,0 26.7528532,50.9950987,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95357207<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7531048,50.9950545,0 26.7529819,50.9950551,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95453049<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7555286,51.0030539,0 26.7545999,51.0029895,0 26.7541099,51.0030133,0 26.7533053,51.0030099,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95999001<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7497142,51.0014461,0 26.7495393,51.0019071,0 26.7492534,51.0026430,0 26.7491979,51.0027833,0 26.7488856,51.0035812,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 95999003<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7382007,51.0007276,0 26.7381370,51.0007763,0 26.7381191,51.0008196,0 26.7380952,51.0009154,0 26.7380774,51.0010809,0 26.7380746,51.0012537,0 26.7380759,51.0013836,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 99065774<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7509607,51.0081341,0 26.7508845,51.0081184,0 26.7507950,51.0080903,0 26.7507190,51.0080678,0 26.7507190,51.0079130,0 26.7507190,51.0077188,0 26.7507637,51.0075753,0 26.7508223,51.0073222,0 26.7509670,51.0071508,0 26.7510333,51.0070833,0 26.7511007,51.0070214,0 26.7511566,51.0069383,0 26.7512909,51.0064960,0 26.7513686,51.0062889,0 26.7513686,51.0062361,0 26.7513519,51.0059125,0 26.7512680,51.0055748,0 26.7511842,51.0052547,0 26.7511227,51.0049029,0 26.7511674,51.0047481,0 26.7512456,51.0045370,0 26.7512989,51.0041929,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 99932188<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7527797,51.0041104,0 26.7516186,51.0039834,0 26.7513504,51.0039566,0 26.7512272,51.0039442,0 26.7493811,51.0037594,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 100078298<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7524818,51.0017928,0 26.7524548,51.0018871,0 26.7523108,51.0023334,0 26.7522006,51.0027202,0 26.7521961,51.0028960,0 26.7520454,51.0034351,0 26.7519209,51.0038807,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 100322333<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7545999,51.0029895,0 26.7545155,51.0030948,0 26.7544274,51.0032280,0 26.7543558,51.0037208,0 26.7542644,51.0039630,0 26.7541960,51.0041698,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 100705673<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7500785,51.0033810,0 26.7500902,51.0034022,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 101102565<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7491219,51.0026227,0 26.7491765,51.0026311,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 101102567<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7574578,51.0039333,0 26.7573290,51.0042844,0 26.7572347,51.0045961,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 101804337<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7491721,51.0022873,0 26.7491650,51.0022372,0 26.7491582,51.0021970,0 26.7491495,51.0021402,0 26.7491330,51.0020670,0 26.7491107,51.0019853,0 26.7490932,51.0019212,0 26.7490286,51.0018034,0 26.7490266,51.0018002,0 26.7489771,51.0017195,0 26.7489119,51.0016241,0 26.7488256,51.0015050,0 26.7487619,51.0014401,0 26.7487029,51.0013753,0 26.7486343,51.0013032,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 101807053<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7443829,50.9993490,0 26.7442071,50.9993322,0 26.7440060,50.9993056,0 26.7436772,50.9992789,0 26.7433637,50.9992408,0 26.7430970,50.9992055,0 26.7428683,50.9991836,0 26.7427168,50.9991836,0 26.7425870,50.9992552,0 26.7424886,50.9993061,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 101807054<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7448539,50.9994339,0 26.7448365,50.9993937,0 26.7448204,50.9993683,0 26.7447695,50.9993019,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 101807058<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7447695,50.9993019,0 26.7445150,50.9993582,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 102205292<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469087,50.9878826,0 26.7469617,50.9878517,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 102205298<br/>highway: path<br/>surface: metal<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7468343,50.9879277,0 26.7469087,50.9878826,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 102210244<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7460799,50.9884412,0 26.7461018,50.9884032,0 26.7462019,50.9883683,0 26.7462495,50.9883515,0 26.7462953,50.9883338,0 26.7463734,50.9883071,0 26.7465512,50.9882266,0 26.7466589,50.9881764,0 26.7467942,50.9881159,0 26.7468039,50.9880499,0 26.7467773,50.9879937,0 26.7468343,50.9879277,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 102350698<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7500785,51.0033810,0 26.7500783,51.0033677,0 26.7500664,51.0033321,0 26.7500581,51.0033137,0 26.7500504,51.0032954,0 26.7500401,51.0032762,0 26.7500428,51.0032570,0 26.7500710,51.0032188,0 26.7501179,51.0031584,0 26.7501412,51.0031264,0 26.7501455,51.0031024,0 26.7501666,51.0030571,0 26.7501963,51.0029891,0 26.7501963,51.0029398,0 26.7501942,51.0028745,0 26.7501933,51.0028265,0 26.7501742,51.0027940,0 26.7501586,51.0027662,0 26.7501519,51.0027483,0 26.7501536,51.0027372,0 26.7501603,51.0027236,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 102350704<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7500902,51.0034022,0 26.7501101,51.0034490,0 26.7501494,51.0037315,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 103996691<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7486753,50.9955464,0 26.7487215,50.9956000,0 26.7487309,50.9956404,0 26.7487238,50.9957357,0 26.7487151,50.9957618,0 26.7486430,50.9958094,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 104822635<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7510664,50.9916732,0 26.7510963,50.9916632,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 104822637<br/>highway: footway<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7511726,50.9916339,0 26.7512084,50.9916222,0 26.7513056,50.9915978,0 26.7514305,50.9915576,0 26.7517279,50.9914488,0 26.7521400,50.9912947,0 26.7524380,50.9911836,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 104825047<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7510963,50.9916632,0 26.7511726,50.9916339,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 106302457<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7419737,51.0035043,0 26.7419194,51.0035012,0 26.7418605,51.0034927,0 26.7417953,51.0034810,0 26.7417252,51.0034628,0 26.7416214,51.0034370,0 26.7414959,51.0034051,0 26.7414019,51.0033830,0 26.7413450,51.0033690,0 26.7412016,51.0033667,0 26.7409531,51.0033651,0 26.7407244,51.0033682,0 26.7406069,51.0033690,0 26.7405204,51.0033698,0 26.7404784,51.0033698,0 26.7403902,51.0033637,0 26.7401680,51.0033469,0 26.7401357,51.0032964,0 26.7401035,51.0032438,0 26.7400737,51.0031888,0 26.7400273,51.0030937,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108840555<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7464057,51.0070496,0 26.7468986,51.0070418,0 26.7474008,51.0070243,0 26.7475488,51.0070210,0 26.7480096,51.0070114,0 26.7484057,51.0070095,0 26.7485560,51.0070202,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108840556<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7484057,51.0070095,0 26.7483947,51.0064173,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108840557<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7463770,51.0064061,0 26.7475090,51.0064209,0 26.7483947,51.0064173,0 26.7489750,51.0064983,0 26.7490269,51.0065029,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108840558<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7462649,51.0047891,0 26.7465483,51.0048382,0 26.7468055,51.0048599,0 26.7470165,51.0048720,0 26.7472737,51.0048551,0 26.7474179,51.0048203,0 26.7474434,51.0053164,0 26.7475090,51.0064209,0 26.7475378,51.0067361,0 26.7475488,51.0070210,0 26.7475517,51.0078984,0 26.7475721,51.0083121,0 26.7475769,51.0084085,0 26.7473366,51.0086289,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108840559<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7464686,51.0086092,0 26.7465953,51.0086122,0 26.7469309,51.0086152,0 26.7473366,51.0086289,0 26.7476505,51.0086380,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 108840560<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7458392,51.0053223,0 26.7463015,51.0053163,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 108984901<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7454169,51.0031539,0 26.7453861,51.0031610,0 26.7452862,51.0031697,0 26.7451655,51.0031803,0 26.7450991,51.0031865,0 26.7450478,51.0031790,0 26.7448847,51.0031560,0 26.7447929,51.0031429,0 26.7447146,51.0031031,0 26.7445668,51.0030271,0 26.7445630,51.0028480,0 26.7443978,51.0027955,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109179458<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7636285,50.9908131,0 26.7634746,50.9907793,0 26.7633703,50.9907538,0 26.7632447,50.9907197,0 26.7631462,50.9906978,0 26.7630807,50.9906942,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109179495<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7635781,50.9910188,0 26.7635200,50.9909812,0 26.7634676,50.9909420,0 26.7634023,50.9908959,0 26.7633726,50.9908798,0 26.7633262,50.9908623,0 26.7632609,50.9908325,0 26.7631946,50.9908026,0 26.7631541,50.9907777,0 26.7631214,50.9907453,0 26.7631073,50.9907244,0 26.7631012,50.9907057,0 26.7630807,50.9906942,0 26.7630653,50.9906855,0 26.7629827,50.9906503,0 26.7629046,50.9906163,0 26.7628260,50.9905835,0 26.7626830,50.9905230,0 26.7623909,50.9904149,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109179498<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7565369,50.9951437,0 26.7564854,50.9952331,0 26.7564467,50.9953340,0 26.7564120,50.9954276,0 26.7563946,50.9954884,0 26.7563926,50.9955577,0 26.7563925,50.9956151,0 26.7563941,50.9956395,0 26.7564327,50.9956725,0 26.7565162,50.9957416,0 26.7565672,50.9957873,0 26.7566362,50.9958432,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109179501<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7574780,50.9950269,0 26.7573935,50.9949923,0 26.7572757,50.9949570,0 26.7571656,50.9949217,0 26.7570593,50.9948962,0 26.7570033,50.9948816,0 26.7569608,50.9948768,0 26.7568893,50.9948816,0 26.7567417,50.9949024,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109648686<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7451411,50.9988983,0 26.7452152,50.9988921,0 26.7457363,50.9987254,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109648689<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7436852,50.9894133,0 26.7436548,50.9894288,0 26.7435824,50.9894782,0 26.7435069,50.9895598,0 26.7434526,50.9896548,0 26.7433983,50.9897783,0 26.7434013,50.9898448,0 26.7434677,50.9899455,0 26.7434375,50.9900519,0 26.7433711,50.9901545,0 26.7432957,50.9902533,0 26.7432337,50.9903289,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 109648690<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7428333,50.9895805,0 26.7430857,50.9896663,0 26.7433030,50.9897670,0 26.7434013,50.9898448,0 26.7434826,50.9899349,0 26.7435390,50.9899785,0 26.7437259,50.9900321,0 26.7438020,50.9900601,0 26.7438416,50.9901317,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110582967<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7483671,51.0107314,0 26.7483327,51.0107311,0 26.7483010,51.0107430,0 26.7481516,51.0108057,0 26.7480179,51.0108783,0 26.7478763,51.0109558,0 26.7477872,51.0109970,0 26.7476928,51.0110201,0 26.7475883,51.0110515,0 26.7476433,51.0110747,0 26.7477091,51.0111009,0 26.7477534,51.0111380,0 26.7477950,51.0111811,0 26.7478205,51.0112670,0 26.7478289,51.0113589,0 26.7478541,51.0114887,0 26.7478944,51.0116101,0 26.7479279,51.0116914,0 26.7479816,51.0117663,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110582968<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7464971,51.0100971,0 26.7465550,51.0100455,0 26.7466625,51.0099392,0 26.7468110,51.0098265,0 26.7469800,51.0097395,0 26.7472309,51.0096460,0 26.7473333,51.0095945,0 26.7476354,51.0093947,0 26.7478710,51.0092627,0 26.7479732,51.0092073,0 26.7480013,51.0091921,0 26.7481817,51.0091169,0 26.7483590,51.0090392,0 26.7485065,51.0089645,0 26.7485925,51.0089284,0 26.7486990,51.0087789,0 26.7488513,51.0085197,0 26.7488833,51.0082821,0 26.7489601,51.0081210,0 26.7491649,51.0077988,0 26.7493250,51.0074847,0 26.7494274,51.0072511,0 26.7493801,51.0070870,0 26.7492343,51.0068697,0 26.7491468,51.0067156,0 26.7490269,51.0065029,0 26.7489608,51.0063479,0 26.7488471,51.0061300,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110582969<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7487977,51.0053709,0 26.7487734,51.0052725,0 26.7478515,51.0043187,0 26.7477816,51.0035325,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110582971<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7518334,51.0070996,0 26.7517818,51.0070935,0 26.7516589,51.0070935,0 26.7515114,51.0070857,0 26.7513639,51.0070831,0 26.7512083,51.0070806,0 26.7511059,51.0070831,0 26.7510333,51.0070833,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110582972<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7477937,51.0122222,0 26.7477604,51.0122632,0 26.7477236,51.0123174,0 26.7476908,51.0123431,0 26.7475925,51.0123715,0 26.7473836,51.0124256,0 26.7471296,51.0124643,0 26.7469692,51.0124780,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110780891<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7252339,50.9763798,0 26.7252685,50.9764237,0 26.7252999,50.9764854,0 26.7253268,50.9765167,0 26.7253859,50.9765358,0 26.7255569,50.9765896,0 26.7256447,50.9766129,0 26.7257418,50.9766303,0 26.7258689,50.9766303,0 26.7260815,50.9766318,0 26.7262409,50.9766231,0 26.7263250,50.9766047,0 26.7264003,50.9765882,0 26.7265806,50.9765431,0 26.7267539,50.9764921,0 26.7269780,50.9764237,0 26.7270765,50.9763818,0 26.7271523,50.9763483,0 26.7272669,50.9763015,0 26.7273778,50.9762538,0 26.7274554,50.9762235,0 26.7278248,50.9760935,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110780893<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7273000,50.9752047,0 26.7273630,50.9752528,0 26.7274894,50.9753506,0 26.7276230,50.9754620,0 26.7277999,50.9755666,0 26.7280346,50.9757030,0 26.7281687,50.9757605,0 26.7282286,50.9757812,0 26.7282852,50.9758047,0 26.7284275,50.9758245,0 26.7285440,50.9758350,0 26.7287880,50.9758245,0 26.7290191,50.9758163,0 26.7292779,50.9758198,0 26.7295700,50.9758198,0 26.7297530,50.9757884,0 26.7299286,50.9757546,0 26.7301486,50.9756976,0 26.7303002,50.9756336,0 26.7304296,50.9755952,0 26.7304514,50.9755878,0 26.7304968,50.9755719,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 110780894<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7271861,50.9772073,0 26.7272162,50.9771804,0 26.7272427,50.9771571,0 26.7272729,50.9771406,0 26.7273248,50.9771116,0 26.7273697,50.9770877,0 26.7274206,50.9770661,0 26.7274821,50.9770609,0 26.7275413,50.9770460,0 26.7276347,50.9770155,0 26.7277211,50.9769857,0 26.7277661,50.9769536,0 26.7278371,50.9769075,0 26.7278808,50.9768710,0 26.7279542,50.9767957,0 26.7280446,50.9767003,0 26.7281312,50.9765912,0 26.7281977,50.9765075,0 26.7282959,50.9764421,0 26.7283999,50.9763820,0 26.7284952,50.9763366,0 26.7286714,50.9763093,0 26.7289053,50.9762566,0 26.7290035,50.9762293,0 26.7290989,50.9761729,0 26.7291942,50.9761147,0 26.7292635,50.9760892,0 26.7293675,50.9760547,0 26.7294484,50.9760329,0 26.7295148,50.9760365,0 26.7295841,50.9760801,0 26.7296020,50.9760911,0 26.7297314,50.9760241,0 26.7301150,50.9758292,0 26.7301614,50.9757994,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 110996503<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7590529,50.9954678,0 26.7590302,50.9954840,0 26.7589953,50.9955241,0 26.7589499,50.9955890,0 26.7589286,50.9956195,0 26.7589222,50.9956524,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 110996505<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7588909,50.9958317,0 26.7588936,50.9958216,0 26.7588947,50.9958166,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 113741487<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7578433,50.9880017,0 26.7578776,50.9879942,0 26.7579128,50.9879858,0 26.7579491,50.9879805,0 26.7579819,50.9879742,0 26.7580137,50.9879717,0 26.7580474,50.9879711,0 26.7580901,50.9879708,0 26.7581194,50.9879717,0 26.7581458,50.9879730,0 26.7581671,50.9879764,0 26.7581860,50.9879805,0 26.7581968,50.9879944,0 26.7582113,50.9880188,0 26.7582307,50.9880408,0 26.7582501,50.9880658,0 26.7582744,50.9880921,0 26.7583054,50.9881190,0 26.7583296,50.9881354,0 26.7583587,50.9881476,0 26.7584393,50.9881757,0 26.7585411,50.9882124,0 26.7585983,50.9882325,0 26.7586540,50.9882545,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 113757719<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7276383,50.9801501,0 26.7275552,50.9800666,0 26.7275996,50.9800014,0 26.7276913,50.9798709,0 26.7277801,50.9797517,0 26.7278393,50.9796231,0 26.7279104,50.9795318,0 26.7279607,50.9794609,0 26.7280140,50.9793566,0 26.7280672,50.9793044,0 26.7281679,50.9792187,0 26.7282419,50.9791050,0 26.7282804,50.9790416,0 26.7282744,50.9789764,0 26.7282537,50.9788553,0 26.7282537,50.9787546,0 26.7282567,50.9785925,0 26.7282626,50.9784807,0 26.7282863,50.9783353,0 26.7282952,50.9782440,0 26.7282685,50.9780707,0 26.7282656,50.9779719,0 26.7282389,50.9779178,0 26.7281531,50.9777389,0 26.7280588,50.9775403,0 26.7279938,50.9774737,0 26.7279356,50.9774133,0 26.7278774,50.9773546,0 26.7278299,50.9773039,0 26.7277898,50.9772633,0 26.7277822,50.9772573,0 26.7277759,50.9772521,0 26.7277639,50.9772486,0 26.7277536,50.9772453,0 26.7277310,50.9772401,0 26.7276832,50.9772288,0 26.7276357,50.9772190,0 26.7276037,50.9772105,0 26.7275678,50.9772044,0 26.7275455,50.9771989,0 26.7274882,50.9771928,0 26.7274601,50.9771903,0 26.7273742,50.9771825,0 26.7273289,50.9771775,0 26.7273023,50.9771747,0 26.7272733,50.9771650,0 26.7272427,50.9771571,0 26.7272174,50.9771442,0 26.7271577,50.9771252,0 26.7270614,50.9770943,0 26.7270022,50.9770734,0 26.7269217,50.9770376,0 26.7268602,50.9770018,0 26.7267631,50.9769496,0 26.7266849,50.9769124,0 26.7266281,50.9768542,0 26.7265618,50.9768020,0 26.7264979,50.9767469,0 26.7264458,50.9766962,0 26.7263634,50.9766306,0 26.7263250,50.9766047,0 26.7262866,50.9765649,0 26.7261706,50.9765644,0 26.7260707,50.9765434,0 26.7260152,50.9765271,0 26.7259227,50.9764689,0 26.7258561,50.9764200,0 26.7257969,50.9763338,0 26.7257608,50.9762569,0 26.7257497,50.9761800,0 26.7257423,50.9761171,0 26.7257053,50.9760682,0 26.7256720,50.9760146,0 26.7256350,50.9759703,0 26.7255869,50.9759494,0 26.7254722,50.9759167,0 26.7253131,50.9758865,0 26.7252095,50.9758748,0 26.7250504,50.9758538,0 26.7248913,50.9758399,0 26.7248062,50.9758212,0 26.7248173,50.9757723,0 26.7248469,50.9756978,0 26.7248765,50.9756022,0 26.7249098,50.9755091,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 113757720<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7262866,50.9765649,0 26.7263428,50.9765155,0 26.7264584,50.9764427,0 26.7266111,50.9763117,0 26.7266481,50.9762418,0 26.7266666,50.9761282,0 26.7266712,50.9759826,0 26.7266943,50.9758632,0 26.7267522,50.9758020,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 114188309<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7278248,50.9760935,0 26.7278788,50.9760687,0 26.7279490,50.9760210,0 26.7280415,50.9759593,0 26.7281524,50.9758790,0 26.7281986,50.9758359,0 26.7282286,50.9757812,0 26.7282356,50.9757684,0 26.7282910,50.9756520,0 26.7283539,50.9755205,0 26.7282966,50.9754239,0 26.7281987,50.9752890,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 114188310<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7267522,50.9758020,0 26.7267586,50.9758032,0 26.7267669,50.9758050,0 26.7267775,50.9758081,0 26.7268451,50.9758265,0 26.7268899,50.9758398,0 26.7269743,50.9758709,0 26.7271059,50.9759079,0 26.7272345,50.9759454,0 26.7273618,50.9759911,0 26.7274637,50.9760213,0 26.7275605,50.9760475,0 26.7276434,50.9760645,0 26.7277526,50.9760859,0 26.7277705,50.9760878,0 26.7277941,50.9760902,0 26.7278248,50.9760935,0 26.7279423,50.9761028,0 26.7280023,50.9761079,0 26.7280399,50.9761138,0 26.7280909,50.9761233,0 26.7281610,50.9761359,0 26.7281891,50.9761403,0 26.7282326,50.9761479,0 26.7282667,50.9761495,0 26.7282972,50.9761495,0 26.7283478,50.9761428,0 26.7284063,50.9761346,0 26.7284974,50.9761227,0 26.7285630,50.9761138,0 26.7286271,50.9761050,0 26.7286756,50.9760990,0 26.7287082,50.9760981,0 26.7287607,50.9761009,0 26.7288248,50.9761034,0 26.7288789,50.9761050,0 26.7289259,50.9761075,0 26.7289715,50.9761075,0 26.7290060,50.9761085,0 26.7290386,50.9761050,0 26.7290731,50.9761009,0 26.7291237,50.9760934,0 26.7291582,50.9760870,0 26.7292103,50.9760757,0 26.7292849,50.9760581,0 26.7293449,50.9760439,0 26.7294295,50.9760221,0 26.7295046,50.9760016,0 26.7296363,50.9759660,0 26.7297149,50.9759417,0 26.7298230,50.9759090,0 26.7298846,50.9758888,0 26.7299422,50.9758740,0 26.7299947,50.9758570,0 26.7300598,50.9758358,0 26.7301614,50.9757994,0 26.7302515,50.9757696,0 26.7303157,50.9757456,0 26.7303768,50.9757158,0 26.7304302,50.9756802,0 26.7304593,50.9756446,0 26.7304761,50.9756080,0 26.7304968,50.9755719,0 26.7305081,50.9755522,0 26.7305329,50.9754830,0 26.7305450,50.9754454,0 26.7305631,50.9754012,0 26.7305845,50.9753089,0 26.7306105,50.9752463,0 26.7306696,50.9750452,0 26.7306807,50.9749946,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 115803674<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7574425,51.0026193,0 26.7575490,51.0026353,0 26.7576409,51.0026491,0 26.7577434,51.0026645,0 26.7578328,51.0026601,0 26.7578810,51.0026525,0 26.7579276,51.0026447,0 26.7579729,51.0026316,0 26.7580736,51.0026164,0 26.7581755,51.0026212,0 26.7581957,51.0026213,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 115887095<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7515598,50.9826302,0 26.7514822,50.9825695,0 26.7513987,50.9825042,0 26.7513206,50.9824297,0 26.7512685,50.9823715,0 26.7511951,50.9823253,0 26.7510672,50.9822239,0 26.7509725,50.9821613,0 26.7508351,50.9820689,0 26.7506741,50.9819571,0 26.7505415,50.9818572,0 26.7504657,50.9817961,0 26.7504231,50.9817663,0 26.7503757,50.9817215,0 26.7502810,50.9816246,0 26.7502005,50.9815471,0 26.7501342,50.9814711,0 26.7500550,50.9813760,0 26.7499677,50.9812753,0 26.7498377,50.9810640,0 26.7497989,50.9808466,0 26.7498510,50.9806524,0 26.7499117,50.9804866,0 26.7499041,50.9804425,0 26.7498927,50.9803292,0 26.7499098,50.9802743,0 26.7499306,50.9802147,0 26.7498841,50.9801679,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 115887590<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469795,50.9850648,0 26.7460529,50.9843667,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 115891549<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7498841,50.9801679,0 26.7498159,50.9801263,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 115891551<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7498159,50.9801263,0 26.7498010,50.9801172,0 26.7498131,50.9800747,0 26.7498222,50.9800499,0 26.7498526,50.9800279,0 26.7499011,50.9800098,0 26.7500420,50.9799535,0 26.7502178,50.9798810,0 26.7502754,50.9798581,0 26.7503133,50.9798409,0 26.7503512,50.9798037,0 26.7505065,50.9796601,0 26.7505311,50.9796315,0 26.7505709,50.9795754,0 26.7506069,50.9795170,0 26.7506410,50.9794597,0 26.7506410,50.9794263,0 26.7506334,50.9793321,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 115892070<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7562025,50.9919082,0 26.7561657,50.9919202,0 26.7560251,50.9919528,0 26.7558475,50.9920133,0 26.7556329,50.9920925,0 26.7553887,50.9921787,0 26.7553433,50.9921911,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 115912505<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7413952,50.9960937,0 26.7414193,50.9961111,0 26.7414714,50.9961439,0 26.7414951,50.9961781,0 26.7415116,50.9962273,0 26.7415116,50.9963063,0 26.7415211,50.9963972,0 26.7415543,50.9964792,0 26.7415803,50.9965761,0 26.7415993,50.9966565,0 26.7416300,50.9967326,0 26.7416703,50.9968056,0 26.7416750,50.9968652,0 26.7417224,50.9969501,0 26.7417745,50.9970470,0 26.7418408,50.9971826,0 26.7418905,50.9972989,0 26.7418914,50.9973555,0 26.7418977,50.9974422,0 26.7419167,50.9975317,0 26.7419314,50.9976140,0 26.7419072,50.9977120,0 26.7418947,50.9977540,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 116776129<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7448916,50.9995742,0 26.7448719,50.9994823,0 26.7448601,50.9994483,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 116776132<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7449935,51.0000059,0 26.7449129,50.9996646,0 26.7448916,50.9995742,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 116966490<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7495071,51.0014689,0 26.7494967,51.0014801,0 26.7494886,51.0014900,0 26.7494799,51.0015025,0 26.7494743,51.0015127,0 26.7494686,51.0015190,0 26.7494609,51.0015286,0 26.7494435,51.0015431,0 26.7494197,51.0015569,0 26.7493396,51.0016039,0 26.7492384,51.0016683,0 26.7490930,51.0017642,0 26.7490589,51.0017857,0 26.7490449,51.0017947,0 26.7490266,51.0018002,0 26.7488786,51.0018481,0 26.7486956,51.0019073,0 26.7485514,51.0019767,0 26.7484750,51.0020138,0 26.7482982,51.0021337,0 26.7481579,51.0022331,0 26.7480952,51.0022772,0 26.7479686,51.0023269,0 26.7478520,51.0023735,0 26.7478031,51.0024097,0 26.7477129,51.0024776,0 26.7476844,51.0024838,0 26.7476363,51.0024927,0 26.7476254,51.0024951,0 26.7476087,51.0025060,0 26.7475714,51.0025362,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 116980312<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7528963,50.9975635,0 26.7538289,50.9976233,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 116980314<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7539059,50.9976282,0 26.7539392,50.9976304,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 162660585<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7531384,50.9950556,0 26.7531048,50.9950545,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 163034549<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7654483,51.0416216,0 26.7654077,51.0415324,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 163034550<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7655060,51.0417087,0 26.7654483,51.0416216,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 163034553<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7655192,51.0417636,0 26.7655135,51.0417183,0 26.7655060,51.0417087,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 163034554<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7559232,51.0289407,0 26.7562227,51.0292115,0 26.7567783,51.0294670,0 26.7574891,51.0296680,0 26.7576593,51.0297656,0 26.7576324,51.0300155,0 26.7574293,51.0303160,0 26.7572920,51.0307499,0 26.7570739,51.0310279,0 26.7566259,51.0314937,0 26.7564766,51.0320835,0 26.7562944,51.0326488,0 26.7562675,51.0329099,0 26.7562198,51.0331672,0 26.7563392,51.0337870,0 26.7563482,51.0338621,0 26.7564602,51.0341288,0 26.7564826,51.0342143,0 26.7566431,51.0346774,0 26.7568821,51.0353066,0 26.7571449,51.0360015,0 26.7573749,51.0365274,0 26.7576795,51.0367809,0 26.7582708,51.0370354,0 26.7587860,51.0372194,0 26.7590459,51.0374842,0 26.7591749,51.0377034,0 26.7594078,51.0380499,0 26.7594496,51.0380912,0 26.7594825,51.0381419,0 26.7598245,51.0386969,0 26.7601918,51.0393082,0 26.7604531,51.0397147,0 26.7605995,51.0400171,0 26.7606637,51.0401063,0 26.7607249,51.0401363,0 26.7611004,51.0404300,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 169884331<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6845697,51.0418669,0 26.6844708,51.0419772,0 26.6843942,51.0420163,0 26.6843586,51.0420792,0 26.6843076,51.0421916,0 26.6842954,51.0422293,0 26.6842454,51.0423221,0 26.6841132,51.0425142,0 26.6839078,51.0427467,0 26.6837934,51.0429352,0 26.6837490,51.0430776,0 26.6837212,51.0431300,0 26.6836468,51.0434197,0 26.6836368,51.0434372,0 26.6836446,51.0435070,0 26.6836579,51.0435852,0 26.6837867,51.0437807,0 26.6839833,51.0440021,0 26.6840810,51.0441138,0 26.6842198,51.0442611,0 26.6844308,51.0444726,0 26.6844560,51.0445032,0 26.6845271,51.0445737,0 26.6846415,51.0446880,0 26.6846909,51.0447512,0 26.6847370,51.0448104,0 26.6848036,51.0448970,0 26.6848422,51.0449467,0 26.6848600,51.0449677,0 26.6848766,51.0450218,0 26.6849544,51.0451163,0 26.6852181,51.0453096,0 26.6853822,51.0454400,0 26.6854344,51.0454719,0 26.6854310,51.0455598,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 183564547<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7408591,51.0819341,0 26.7408613,51.0819318,0 26.7408482,51.0819198,0 26.7408817,51.0818226,0 26.7405613,51.0815262,0 26.7402194,51.0814233,0 26.7395941,51.0813370,0 26.7393644,51.0812604,0 26.7391244,51.0812573,0 26.7387930,51.0812658,0 26.7384857,51.0812746,0 26.7384057,51.0812765,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 183564550<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7408398,51.0819543,0 26.7408591,51.0819341,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 183564554<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7433122,51.0827629,0 26.7434196,51.0827787,0 26.7436396,51.0827817,0 26.7438500,51.0827952,0 26.7440365,51.0828613,0 26.7443043,51.0829980,0 26.7445792,51.0831677,0 26.7454878,51.0833254,0 26.7458488,51.0834651,0 26.7462146,51.0836243,0 26.7463844,51.0837264,0 26.7467382,51.0839967,0 26.7475392,51.0843061,0 26.7477424,51.0844774,0 26.7479098,51.0846501,0 26.7482373,51.0850241,0 26.7484286,51.0851983,0 26.7489140,51.0855062,0 26.7494997,51.0856849,0 26.7496049,51.0861970,0 26.7497149,51.0864133,0 26.7500975,51.0869224,0 26.7500114,51.0871627,0 26.7495763,51.0876268,0 26.7494495,51.0878701,0 26.7493754,51.0882575,0 26.7493061,51.0886480,0 26.7493706,51.0888387,0 26.7496145,51.0890580,0 26.7497795,51.0892172,0 26.7502577,51.0893508,0 26.7507598,51.0894800,0 26.7510825,51.0895371,0 26.7513408,51.0895220,0 26.7515392,51.0894890,0 26.7520365,51.0893719,0 26.7525362,51.0892217,0 26.7528375,51.0890955,0 26.7533133,51.0888072,0 26.7537723,51.0886420,0 26.7541549,51.0885804,0 26.7546594,51.0885624,0 26.7549582,51.0885804,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 183564555<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7493349,51.0748604,0 26.7493659,51.0749075,0 26.7493892,51.0749938,0 26.7493444,51.0750355,0 26.7491784,51.0751331,0 26.7491646,51.0751308,0 26.7490654,51.0751954,0 26.7484575,51.0756027,0 26.7480128,51.0759858,0 26.7478323,51.0762216,0 26.7477283,51.0764011,0 26.7476900,51.0766069,0 26.7476374,51.0768848,0 26.7476207,51.0772957,0 26.7476111,51.0773317,0 26.7477283,51.0777891,0 26.7477809,51.0779912,0 26.7480034,51.0783528,0 26.7482431,51.0787422,0 26.7483817,51.0792032,0 26.7480317,51.0794900,0 26.7473335,51.0795123,0 26.7472929,51.0795155,0 26.7471543,51.0797799,0 26.7470782,51.0803514,0 26.7471036,51.0805553,0 26.7470393,51.0807879,0 26.7467722,51.0811501,0 26.7460960,51.0817289,0 26.7455466,51.0821023,0 26.7453641,51.0821649,0 26.7448636,51.0823338,0 26.7443666,51.0826312,0 26.7440969,51.0827392,0 26.7440394,51.0827455,0 26.7439870,51.0827328,0 26.7438298,51.0827153,0 26.7433122,51.0827629,0 26.7432277,51.0827501,0 26.7431009,51.0827119,0 26.7427746,51.0826322,0 26.7421727,51.0825568,0 26.7415590,51.0823529,0 26.7412395,51.0822637,0 26.7409301,51.0821756,0 26.7408029,51.0819860,0 26.7408120,51.0819832,0 26.7408398,51.0819543,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 184579088<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6497603,50.9996133,0 26.6499070,50.9996087,0 26.6500716,50.9996344,0 26.6504407,50.9996810,0 26.6509627,50.9996676,0 26.6511883,50.9995703,0 26.6514216,50.9994760,0 26.6515987,50.9993963,0 26.6517505,50.9993354,0 26.6518615,50.9992919,0 26.6519900,50.9992372,0 26.6521923,50.9991729,0 26.6523469,50.9991339,0 26.6525057,50.9991100,0 26.6526334,50.9990965,0 26.6529042,50.9990790,0 26.6530693,50.9990738,0 26.6532353,50.9990639,0 26.6535107,50.9990525,0 26.6536382,50.9990480,0 26.6537541,50.9990257,0 26.6538182,50.9989835,0 26.6538693,50.9989469,0 26.6539025,50.9989232,0 26.6539894,50.9988912,0 26.6540854,50.9988727,0 26.6543707,50.9988199,0 26.6548381,50.9987700,0 26.6551304,50.9987336,0 26.6552940,50.9987114,0 26.6558563,50.9986392,0 26.6562554,50.9985448,0 26.6563286,50.9985016,0 26.6564206,50.9984541,0 26.6566580,50.9983240,0 26.6568063,50.9982379,0 26.6571361,50.9980357,0 26.6572609,50.9979654,0 26.6573489,50.9979143,0 26.6575323,50.9978180,0 26.6577048,50.9977113,0 26.6578420,50.9976219,0 26.6579743,50.9975293,0 26.6579804,50.9975005,0 26.6579927,50.9973493,0 26.6580123,50.9971704,0 26.6580221,50.9970810,0 26.6580441,50.9969954,0 26.6580736,50.9968682,0 26.6580932,50.9967918,0 26.6581017,50.9967140,0 26.6581275,50.9964849,0 26.6581716,50.9962922,0 26.6581887,50.9962305,0 26.6582206,50.9960061,0 26.6582479,50.9958051,0 26.6582320,50.9957631,0 26.6582059,50.9956904,0 26.6582330,50.9956694,0 26.6582473,50.9956593,0 26.6582583,50.9956525,0 26.6583006,50.9956257,0 26.6583251,50.9956105,0 26.6583509,50.9955920,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 184579092<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6588624,50.9954306,0 26.6585248,50.9955415,0 26.6583509,50.9955920,0 26.6582704,50.9956030,0 26.6581349,50.9956289,0 26.6580381,50.9956371,0 26.6579526,50.9956599,0 26.6578747,50.9956769,0 26.6577234,50.9958443,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 185885874<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6020712,51.0080701,0 26.6021309,51.0080636,0 26.6021665,51.0080734,0 26.6023033,51.0081159,0 26.6026465,51.0081393,0 26.6035091,51.0081362,0 26.6039199,51.0081157,0 26.6042266,51.0081091,0 26.6049093,51.0081102,0 26.6054707,51.0081113,0 26.6057566,51.0081048,0 26.6060771,51.0080895,0 26.6063304,51.0080800,0 26.6068225,51.0080953,0 26.6071829,51.0080975,0 26.6077789,51.0081127,0 26.6083091,51.0081280,0 26.6086973,51.0081302,0 26.6089502,51.0081302,0 26.6091997,51.0081433,0 26.6094042,51.0081607,0 26.6096814,51.0081651,0 26.6097854,51.0081760,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 185885883<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6551304,50.9987336,0 26.6550795,50.9986722,0 26.6549987,50.9985858,0 26.6548737,50.9984501,0 26.6547806,50.9983560,0 26.6546777,50.9982913,0 26.6544939,50.9982172,0 26.6543297,50.9981540,0 26.6541704,50.9980954,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 233787961<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7492534,51.0026430,0 26.7493232,51.0027044,0 26.7493862,51.0027943,0 26.7494564,51.0028113,0 26.7495857,51.0028560,0 26.7496988,51.0028958,0 26.7497742,51.0029357,0 26.7497918,51.0029750,0 26.7498076,51.0030103,0 26.7497898,51.0030726,0 26.7498884,51.0031813,0 26.7499927,51.0033137,0 26.7500025,51.0033240,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 233787967<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7497918,51.0029750,0 26.7497628,51.0030134,0 26.7497260,51.0030496,0 26.7496892,51.0030866,0 26.7496421,51.0031126,0 26.7495803,51.0031274,0 26.7495169,51.0031404,0 26.7494463,51.0031431,0 26.7493741,51.0031431,0 26.7493152,51.0031357,0 26.7492534,51.0031154,0 26.7492107,51.0030894,0 26.7492034,51.0030625,0 26.7492019,51.0030181,0 26.7492122,51.0029829,0 26.7492269,51.0029421,0 26.7492475,51.0028986,0 26.7492696,51.0028550,0 26.7493108,51.0028235,0 26.7493535,51.0028068,0 26.7493862,51.0027943,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 234169181<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7539248,51.0026688,0 26.7540333,51.0028198,0 26.7541099,51.0030133,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234169182<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7573617,51.0048732,0 26.7574737,51.0048996,0 26.7575429,51.0049394,0 26.7577432,51.0051000,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234169183<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7520454,51.0034351,0 26.7517902,51.0034078,0 26.7516037,51.0034342,0 26.7513525,51.0035055,0 26.7510936,51.0036676,0 26.7510135,51.0037432,0 26.7509885,51.0037684,0 26.7509537,51.0037991,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 234169184<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7543558,51.0037208,0 26.7542969,51.0035127,0 26.7542698,51.0033921,0 26.7541990,51.0032650,0 26.7541220,51.0032100,0 26.7541099,51.0030133,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 234169185<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7545999,51.0029895,0 26.7543684,51.0030891,0 26.7542164,51.0031612,0 26.7541220,51.0032100,0 26.7540325,51.0032021,0 26.7537784,51.0031720,0 26.7533053,51.0030099,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234169186<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7533053,51.0030099,0 26.7538248,51.0027400,0 26.7539248,51.0026688,0 26.7540217,51.0025814,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 234169187<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7523108,51.0023334,0 26.7529455,51.0024650,0 26.7530254,51.0025313,0 26.7534451,51.0026222,0 26.7538248,51.0027400,0 26.7540333,51.0028198,0 26.7542250,51.0029225,0 26.7545999,51.0029895,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234728246<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7454744,51.0047911,0 26.7450783,51.0047980,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234728247<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7462649,51.0047891,0 26.7459809,51.0047871,0 26.7456549,51.0047884,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234728248<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7455844,51.0048452,0 26.7456012,51.0048417,0 26.7456166,51.0048362,0 26.7456300,51.0048290,0 26.7456409,51.0048202,0 26.7456489,51.0048102,0 26.7456536,51.0047995,0 26.7456549,51.0047884,0 26.7456527,51.0047773,0 26.7456472,51.0047668,0 26.7456385,51.0047571,0 26.7456269,51.0047486,0 26.7456130,51.0047418,0 26.7455972,51.0047368,0 26.7455801,51.0047338,0 26.7455625,51.0047330,0 26.7455449,51.0047343,0 26.7455281,51.0047378,0 26.7455127,51.0047433,0 26.7454993,51.0047506,0 26.7454884,51.0047594,0 26.7454804,51.0047693,0 26.7454757,51.0047800,0 26.7454744,51.0047911,0 26.7454766,51.0048022,0 26.7454821,51.0048128,0 26.7454908,51.0048225,0 26.7455024,51.0048309,0 26.7455163,51.0048377,0 26.7455321,51.0048428,0 26.7455492,51.0048457,0 26.7455668,51.0048466,0 26.7455844,51.0048452,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234728249<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7458281,51.0050032,0 26.7458820,51.0049063,0 26.7459247,51.0048467,0 26.7459809,51.0047871,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 234728250<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7456166,51.0048362,0 26.7456896,51.0048866,0 26.7458281,51.0050032,0 26.7458392,51.0053223,0 26.7458409,51.0053736,0 26.7458531,51.0057238,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 235390383<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7473152,51.0044073,0 26.7475617,51.0045480,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 235390385<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7470911,51.0034745,0 26.7470266,51.0037504,0 26.7474066,51.0037847,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 235390386<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7473497,51.0039487,0 26.7470849,51.0039338,0 26.7471844,51.0042858,0 26.7471792,51.0043832,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 235907186<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7462522,51.0046050,0 26.7465802,51.0046156,0 26.7468436,51.0046231,0 26.7469099,51.0046566,0 26.7470442,51.0047069,0 26.7474179,51.0048203,0 26.7483664,51.0053242,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 244370970<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7664998,51.1110219,0 26.7671419,51.1111084,0 26.7676612,51.1111683,0 26.7681593,51.1111816,0 26.7685726,51.1112215,0 26.7690390,51.1113213,0 26.7695689,51.1114743,0 26.7698974,51.1116074,0 26.7702472,51.1116873,0 26.7708195,51.1117605,0 26.7712964,51.1117804,0 26.7717627,51.1117804,0 26.7721867,51.1117405,0 26.7725152,51.1117338,0 26.7727908,51.1117471,0 26.7729921,51.1118004,0 26.7732571,51.1119601,0 26.7735009,51.1121197,0 26.7737234,51.1122462,0 26.7740308,51.1125256,0 26.7742004,51.1127518,0 26.7743063,51.1129847,0 26.7744335,51.1131710,0 26.7745432,51.1132918,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 277926273<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7503003,51.0015201,0 26.7502556,51.0016624,0 26.7501672,51.0019408,0 26.7500078,51.0019183,0 26.7499162,51.0019057,0 26.7498584,51.0019007,0 26.7497978,51.0019060,0 26.7497273,51.0019592,0 26.7496104,51.0020700,0 26.7495330,51.0021374,0 26.7495048,51.0021799,0 26.7495181,51.0022204,0 26.7495461,51.0022582,0 26.7495970,51.0023155,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 277926274<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7501672,51.0019408,0 26.7503556,51.0019654,0 26.7505147,51.0019876,0 26.7506669,51.0020098,0 26.7506936,51.0020230,0 26.7507105,51.0020567,0 26.7506852,51.0021578,0 26.7506411,51.0022973,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279574038<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7476543,51.0004540,0 26.7475978,51.0006378,0 26.7475811,51.0006924,0 26.7475515,51.0007885,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279574039<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7474924,51.0004315,0 26.7474476,51.0005685,0 26.7474016,51.0007297,0 26.7473963,51.0007469,0 26.7474101,51.0008079,0 26.7474232,51.0008661,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279579538<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7522071,51.0014632,0 26.7521110,51.0017478,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279579539<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7520638,51.0014485,0 26.7519759,51.0017310,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279579540<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7519315,51.0014350,0 26.7520638,51.0014485,0 26.7522071,51.0014632,0 26.7523083,51.0014735,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 279861178<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7475811,51.0006924,0 26.7474101,51.0008079,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279861180<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7478339,51.0004789,0 26.7477921,51.0006136,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279861181<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7475978,51.0006378,0 26.7477046,51.0006507,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 279861183<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7472135,51.0006270,0 26.7472720,51.0006582,0 26.7474016,51.0007297,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 279861184<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7477921,51.0006136,0 26.7478062,51.0006162,0 26.7478192,51.0006205,0 26.7478306,51.0006263,0 26.7478400,51.0006334,0 26.7478471,51.0006416,0 26.7478514,51.0006504,0 26.7478530,51.0006596,0 26.7478516,51.0006688,0 26.7478475,51.0006776,0 26.7478406,51.0006858,0 26.7478314,51.0006930,0 26.7478201,51.0006989,0 26.7478072,51.0007033,0 26.7477932,51.0007061,0 26.7477786,51.0007071,0 26.7477639,51.0007062,0 26.7477499,51.0007036,0 26.7477369,51.0006993,0 26.7477254,51.0006935,0 26.7477160,51.0006864,0 26.7477090,51.0006783,0 26.7477047,51.0006694,0 26.7477031,51.0006602,0 26.7477046,51.0006507,0 26.7477086,51.0006422,0 26.7477155,51.0006340,0 26.7477247,51.0006268,0 26.7477360,51.0006209,0 26.7477489,51.0006165,0 26.7477629,51.0006137,0 26.7477775,51.0006128,0 26.7477921,51.0006136,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 279861190<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7472087,51.0006779,0 26.7472720,51.0006582,0 26.7473105,51.0006462,0 26.7473831,51.0006083,0 26.7474476,51.0005685,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 280145235<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7452966,50.9992959,0 26.7452513,50.9993393,0 26.7452059,50.9993826,0 26.7450541,50.9995056,0 26.7449856,50.9995775,0 26.7449129,50.9996646,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 280432707<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7450998,51.0004626,0 26.7449935,51.0000059,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 280721241<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7446449,50.9987384,0 26.7450170,50.9986609,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 280721242<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7447802,50.9989971,0 26.7451478,50.9989155,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 282567881<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7463015,51.0053163,0 26.7467629,51.0053257,0 26.7469947,51.0053222,0 26.7474434,51.0053164,0 26.7480510,51.0053286,0 26.7483664,51.0053242,0 26.7485455,51.0053217,0 26.7487977,51.0053709,0 26.7488246,51.0056199,0 26.7488284,51.0058788,0 26.7488373,51.0059662,0 26.7488471,51.0061300,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282567888<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7463293,51.0057177,0 26.7458531,51.0057238,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282567890<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7463050,51.0053676,0 26.7458409,51.0053736,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282567893<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7443593,51.0051318,0 26.7443490,51.0048101,0 26.7442569,51.0048090,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282567895<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7455321,51.0048428,0 26.7452788,51.0049980,0 26.7451642,51.0051356,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282567897<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7452312,51.0058484,0 26.7442388,51.0058642,0 26.7437296,51.0058752,0 26.7436733,51.0058731,0 26.7436517,51.0058593,0 26.7437373,51.0051288,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574230<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7426369,51.0077422,0 26.7425128,51.0077660,0 26.7423615,51.0077880,0 26.7422399,51.0077926,0 26.7420040,51.0078064,0 26.7416767,51.0078374,0 26.7414811,51.0078754,0 26.7412799,51.0079226,0 26.7411154,51.0079916,0 26.7410477,51.0080572,0 26.7410002,51.0081273,0 26.7407046,51.0082273,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574231<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7427634,51.0073954,0 26.7427144,51.0074607,0 26.7427144,51.0075666,0 26.7427512,51.0076546,0 26.7427881,51.0076850,0 26.7428329,51.0077144,0 26.7428928,51.0077387,0 26.7429605,51.0077623,0 26.7430374,51.0077770,0 26.7431138,51.0077917,0 26.7432044,51.0077964,0 26.7432936,51.0077942,0 26.7433494,51.0077799,0 26.7434056,51.0077535,0 26.7435629,51.0076597,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574232<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437189,51.0088719,0 26.7439385,51.0087860,0 26.7443243,51.0086964,0 26.7445974,51.0086142,0 26.7449001,51.0085769,0 26.7454106,51.0085582,0 26.7456883,51.0085667,0 26.7455822,51.0085439,0 26.7454581,51.0084854,0 26.7452538,51.0084235,0 26.7449177,51.0083764,0 26.7447677,51.0083666,0 26.7446022,51.0083666,0 26.7444238,51.0083601,0 26.7442712,51.0083406,0 26.7441212,51.0082804,0 26.7439842,51.0082136,0 26.7438859,51.0081600,0 26.7437544,51.0081151,0 26.7436593,51.0080426,0 26.7436410,51.0080012,0 26.7435550,51.0079160,0 26.7435011,51.0078583,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574233<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437295,51.0058914,0 26.7437296,51.0058752,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574234<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7442388,51.0058642,0 26.7442389,51.0058844,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574235<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7442389,51.0058844,0 26.7442390,51.0059390,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574236<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437294,51.0059453,0 26.7437295,51.0058914,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574237<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7431726,51.0072955,0 26.7427860,51.0072681,0 26.7426931,51.0072995,0 26.7426411,51.0073227,0 26.7426095,51.0073368,0 26.7425806,51.0073622,0 26.7425580,51.0073911,0 26.7425372,51.0074406,0 26.7425226,51.0075164,0 26.7425300,51.0075704,0 26.7425541,51.0076422,0 26.7425902,51.0076944,0 26.7426369,51.0077422,0 26.7426490,51.0077546,0 26.7427173,51.0078019,0 26.7427971,51.0078414,0 26.7428977,51.0078753,0 26.7429820,51.0078930,0 26.7431022,51.0079107,0 26.7431836,51.0079154,0 26.7433064,51.0079118,0 26.7433852,51.0078970,0 26.7434818,51.0078689,0 26.7435011,51.0078583,0 26.7435637,51.0078239,0 26.7436287,51.0077791,0 26.7437023,51.0077290,0 26.7437721,51.0076739,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574238<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7425902,51.0076944,0 26.7427512,51.0076546,0 26.7430009,51.0075814,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574239<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7433064,51.0079118,0 26.7432936,51.0077942,0 26.7432775,51.0076086,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574240<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7433051,51.0076398,0 26.7435629,51.0076597,0 26.7437721,51.0076739,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574241<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7425372,51.0074406,0 26.7427144,51.0074607,0 26.7429146,51.0074819,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574242<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7427173,51.0078019,0 26.7428329,51.0077144,0 26.7430009,51.0075814,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574243<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7428977,51.0078753,0 26.7429605,51.0077623,0 26.7430526,51.0076035,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574244<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7431022,51.0079107,0 26.7431138,51.0077917,0 26.7431179,51.0077055,0 26.7431262,51.0076194,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574245<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7425300,51.0075704,0 26.7427144,51.0075666,0 26.7429719,51.0075627,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574246<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7426411,51.0073227,0 26.7427634,51.0073954,0 26.7429146,51.0074819,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574247<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7431726,51.0072955,0 26.7432232,51.0072989,0 26.7432718,51.0073084,0 26.7433165,51.0073237,0 26.7433556,51.0073442,0 26.7433877,51.0073691,0 26.7434113,51.0073974,0 26.7434258,51.0074281,0 26.7434304,51.0074600,0 26.7434250,51.0074919,0 26.7434099,51.0075224,0 26.7433856,51.0075506,0 26.7433531,51.0075752,0 26.7433135,51.0075953,0 26.7432775,51.0076086,0 26.7432196,51.0076193,0 26.7431689,51.0076222,0 26.7431262,51.0076194,0 26.7431183,51.0076189,0 26.7430697,51.0076094,0 26.7430526,51.0076035,0 26.7430250,51.0075941,0 26.7430009,51.0075814,0 26.7429859,51.0075736,0 26.7429719,51.0075627,0 26.7429538,51.0075487,0 26.7429302,51.0075203,0 26.7429157,51.0074896,0 26.7429146,51.0074819,0 26.7429111,51.0074577,0 26.7429165,51.0074259,0 26.7429316,51.0073953,0 26.7429559,51.0073671,0 26.7429884,51.0073425,0 26.7430280,51.0073224,0 26.7430731,51.0073075,0 26.7431219,51.0072984,0 26.7431726,51.0072955,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574248<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7435011,51.0078583,0 26.7434056,51.0077535,0 26.7433051,51.0076398,0 26.7432775,51.0076086,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574249<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7431836,51.0079154,0 26.7433297,51.0079422,0 26.7435016,51.0079928,0 26.7436593,51.0080426,0 26.7436632,51.0081366,0 26.7435750,51.0082924,0 26.7434617,51.0084641,0 26.7434533,51.0086067,0 26.7435582,51.0086991,0 26.7436884,51.0088444,0 26.7437189,51.0088719,0 26.7437241,51.0090058,0 26.7437261,51.0090583,0 26.7437134,51.0091564,0 26.7437093,51.0091877,0 26.7437252,51.0093321,0 26.7437278,51.0093595,0 26.7437310,51.0093915,0 26.7437345,51.0094260,0 26.7437642,51.0095679,0 26.7439126,51.0096912,0 26.7441975,51.0098219,0 26.7444290,51.0099376,0 26.7445733,51.0099929,0 26.7447021,51.0100422,0 26.7448623,51.0101804,0 26.7449443,51.0102478,0 26.7450129,51.0102979,0 26.7451102,51.0103410,0 26.7452186,51.0103869,0 26.7453070,51.0104328,0 26.7453225,51.0104885,0 26.7452982,51.0105511,0 26.7452318,51.0105692,0 26.7451279,51.0105664,0 26.7450372,51.0105261,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574250<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7442390,51.0059390,0 26.7442390,51.0059569,0 26.7440135,51.0059567,0 26.7437294,51.0059565,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574251<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7440135,51.0059567,0 26.7440133,51.0060249,0 26.7437292,51.0060246,0 26.7437294,51.0059565,0 26.7437294,51.0059453,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574252<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7440133,51.0060249,0 26.7438011,51.0062242,0 26.7436018,51.0064078,0 26.7434054,51.0065805,0 26.7433556,51.0073442,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282574253<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437721,51.0076739,0 26.7438604,51.0076894,0 26.7439354,51.0077112,0 26.7439902,51.0077400,0 26.7440250,51.0077826,0 26.7437873,51.0079229,0 26.7436410,51.0080012,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593693<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7422074,51.0094720,0 26.7423811,51.0095428,0 26.7425000,51.0095782,0 26.7426063,51.0096058,0 26.7427064,51.0096077,0 26.7428222,51.0095920,0 26.7429566,51.0095330,0 26.7431099,51.0094818,0 26.7432632,51.0094188,0 26.7433914,51.0093834,0 26.7435165,51.0093657,0 26.7436542,51.0093598,0 26.7437278,51.0093595,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593694<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437241,51.0090058,0 26.7434806,51.0089424,0 26.7431575,51.0088790,0 26.7428678,51.0087998,0 26.7426412,51.0087390,0 26.7423474,51.0086413,0 26.7421499,51.0085504,0 26.7420724,51.0086417,0 26.7419087,51.0088266,0 26.7418542,51.0089402,0 26.7418080,51.0090431,0 26.7417954,51.0091593,0 26.7418290,51.0093020,0 26.7418290,51.0094683,0 26.7418129,51.0096173,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593695<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7441349,51.0093948,0 26.7441362,51.0093354,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593696<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7448337,51.0094006,0 26.7448349,51.0093412,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593697<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7445410,51.0093982,0 26.7445422,51.0093388,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593698<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7451459,51.0093713,0 26.7457989,51.0093655,0 26.7463573,51.0093605,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593699<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7400074,51.0098275,0 26.7400616,51.0098931,0 26.7400910,51.0099539,0 26.7400616,51.0100252,0 26.7399651,51.0101123,0 26.7398770,51.0102021,0 26.7398224,51.0102866,0 26.7398014,51.0103738,0 26.7398728,51.0104530,0 26.7399861,51.0105084,0 26.7400784,51.0105507,0 26.7402589,51.0105718,0 26.7404352,51.0105560,0 26.7406199,51.0105137,0 26.7407206,51.0105190,0 26.7408591,51.0105586,0 26.7410480,51.0106167,0 26.7411949,51.0106563,0 26.7413082,51.0106774,0 26.7414425,51.0106642,0 26.7415601,51.0106405,0 26.7417474,51.0105848,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593700<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7410002,51.0081273,0 26.7411454,51.0081045,0 26.7412797,51.0080966,0 26.7414308,51.0081072,0 26.7415987,51.0081362,0 26.7417456,51.0081943,0 26.7418381,51.0082572,0 26.7419766,51.0083813,0 26.7421499,51.0085504,0 26.7422284,51.0086269,0 26.7425055,51.0088963,0 26.7426566,51.0090468,0 26.7426859,51.0091446,0 26.7426440,51.0092159,0 26.7424299,51.0093294,0 26.7422074,51.0094720,0 26.7420018,51.0095486,0 26.7418129,51.0096173,0 26.7416786,51.0096278,0 26.7414855,51.0095961,0 26.7413134,51.0095301,0 26.7411414,51.0093717,0 26.7410364,51.0092502,0 26.7409105,51.0091525,0 26.7407930,51.0090891,0 26.7406839,51.0090653,0 26.7405286,51.0090759,0 26.7403775,51.0090838,0 26.7401966,51.0091355,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593701<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7426859,51.0091446,0 26.7429434,51.0091536,0 26.7437134,51.0091564,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593702<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7401966,51.0091355,0 26.7400913,51.0091752,0 26.7399612,51.0092650,0 26.7398479,51.0093468,0 26.7397807,51.0094472,0 26.7397765,51.0095555,0 26.7398101,51.0096453,0 26.7398521,51.0097430,0 26.7400074,51.0098275,0 26.7401165,51.0098697,0 26.7402760,51.0099014,0 26.7405153,51.0098988,0 26.7407482,51.0098651,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593703<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7401966,51.0091355,0 26.7402425,51.0091852,0 26.7403349,51.0092644,0 26.7404104,51.0093436,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593704<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437252,51.0093321,0 26.7441362,51.0093354,0 26.7445422,51.0093388,0 26.7448349,51.0093412,0 26.7451465,51.0093437,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593705<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7407046,51.0082273,0 26.7406279,51.0083042,0 26.7404558,51.0084481,0 26.7403215,51.0086515,0 26.7402082,51.0088139,0 26.7401758,51.0089992,0 26.7401966,51.0091355,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593706<br/>highway: footway<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7437310,51.0093915,0 26.7441349,51.0093948,0 26.7445410,51.0093982,0 26.7448337,51.0094006,0 26.7451453,51.0094031,0 26.7451459,51.0093713,0 26.7451465,51.0093437,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593708<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7427971,51.0078414,0 26.7426864,51.0079385,0 26.7425885,51.0080244,0 26.7424430,51.0081159,0 26.7423213,51.0081813,0 26.7421403,51.0082299,0 26.7419415,51.0082560,0 26.7418381,51.0082572,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282593920<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7445733,51.0099929,0 26.7447441,51.0100156,0 26.7448636,51.0100476,0 26.7450140,51.0100768,0 26.7451622,51.0101004,0 26.7453214,51.0100935,0 26.7454408,51.0100615,0 26.7455691,51.0100253,0 26.7456509,51.0099863,0 26.7457306,51.0098836,0 26.7457704,51.0097778,0 26.7458049,51.0096303,0 26.7457989,51.0093655,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282614366<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7407482,51.0098651,0 26.7408988,51.0098483,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282614367<br/>highway: footway<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7408988,51.0098483,0 26.7411280,51.0098196,0 26.7413505,51.0097430,0 26.7415562,51.0096875,0 26.7416786,51.0096278,0 26.7417516,51.0096948,0 26.7417641,51.0098876,0 26.7417264,51.0101966,0 26.7417096,51.0103101,0 26.7417474,51.0103788,0 26.7417641,51.0104791,0 26.7417474,51.0105848,0 26.7416340,51.0106772,0 26.7414661,51.0107907,0 26.7414074,51.0109228,0 26.7412731,51.0113004,0 26.7411430,51.0116015,0 26.7410548,51.0118312,0 26.7410086,51.0121481,0 26.7409751,51.0124069,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282615394<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7435210,51.0051269,0 26.7431918,51.0056336,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 282615395<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7458531,51.0057238,0 26.7452204,51.0057334,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283489516<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7409745,50.9986469,0 26.7411112,50.9981942,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283489517<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7402292,50.9982139,0 26.7409718,50.9983184,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283489519<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7408773,50.9986384,0 26.7409718,50.9983184,0 26.7410125,50.9981799,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283489520<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7401725,50.9978436,0 26.7407349,50.9979251,0 26.7408399,50.9976434,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283489521<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7417558,50.9979847,0 26.7418309,50.9977890,0 26.7408399,50.9976434,0 26.7402900,50.9976337,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283495276<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7393202,50.9974269,0 26.7395773,50.9973281,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 283495277<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7412242,50.9968408,0 26.7410717,50.9972781,0 26.7410681,50.9973067,0 26.7410841,50.9973269,0 26.7411234,50.9973498,0 26.7411932,50.9973617,0 26.7411492,50.9974726,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 309307199<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5612575,51.0255918,0 26.5607873,51.0261832,0 26.5575746,51.0295049,0 26.5566969,51.0297218,0 26.5561484,51.0301062,0 26.5550200,51.0325997,0 26.5545169,51.0335320,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 312117850<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6729834,50.9134921,0 26.6740170,50.9137183,0 26.6823348,50.9143696,0 26.6823758,50.9144791,0 26.6821167,50.9149617,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 312117851<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7410575,50.9187624,0 26.7404161,50.9185593,0 26.7397264,50.9184738,0 26.7388494,50.9184587,0 26.7388255,50.9185668,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 312117853<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6712126,50.9142891,0 26.6709814,50.9141986,0 26.6708778,50.9142212,0 26.6704871,50.9144474,0 26.6702997,50.9144675,0 26.6700884,50.9144399,0 26.6689961,50.9139925,0 26.6686012,50.9140217,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 312131529<br/>highway: path<br/>surface: grass<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7764336,50.9127039,0 26.7766606,50.9124918,0 26.7772063,50.9124471,0 26.7799177,50.9123762,0 26.7821168,50.9123001,0 26.7880958,50.9120674,0 26.7905696,50.9119480,0 26.7920311,50.9118998,0 26.7923613,50.9119687,0 26.7926651,50.9119654,0 26.7932382,50.9119453,0 26.7934728,50.9119775,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 316207308<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7395410,50.9961809,0 26.7397259,50.9960465,0 26.7402144,50.9957841,0 26.7402860,50.9957349,0 26.7403177,50.9956204,0 26.7404545,50.9954282,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 317414666<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469339,51.0124810,0 26.7468879,51.0124849,0 26.7466708,51.0124720,0 26.7463718,51.0124462,0 26.7461792,51.0124308,0 26.7459089,51.0124359,0 26.7457696,51.0124488,0 26.7456303,51.0125029,0 26.7456072,51.0125130,0 26.7455750,51.0125189,0 26.7455610,51.0125197,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 317414667<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469692,51.0124780,0 26.7469339,51.0124810,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 331909439<br/>highway: path<br/>surface: sand<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9768566,50.9070675,0 26.9768591,50.9069263,0 26.9767801,50.9068131,0 26.9765934,50.9067497,0 26.9762917,50.9066998,0 26.9758177,50.9066229,0 26.9752360,50.9065413,0 26.9749416,50.9065051,0 26.9747046,50.9064779,0 26.9745394,50.9064191,0 26.9741659,50.9063149,0 26.9739217,50.9062198,0 26.9736919,50.9061247,0 26.9734621,50.9060024,0 26.9731964,50.9059028,0 26.9728086,50.9057669,0 26.9725859,50.9057035,0 26.9723633,50.9056220,0 26.9720976,50.9055631,0 26.9718965,50.9055224,0 26.9716399,50.9054651,0 26.9714621,50.9055195,0 26.9713199,50.9054619,0 26.9711879,50.9054074,0 26.9710914,50.9053594,0 26.9709999,50.9053176,0 26.9708024,50.9051749,0 26.9706659,50.9050798,0 26.9705690,50.9049938,0 26.9705043,50.9049598,0 26.9704229,50.9048229,0 26.9703087,50.9046452,0 26.9701538,50.9044914,0 26.9700624,50.9043713,0 26.9698186,50.9040783,0 26.9696510,50.9039214,0 26.9694377,50.9037063,0 26.9693408,50.9035613,0 26.9691720,50.9034006,0 26.9689386,50.9031764,0 26.9686727,50.9029931,0 26.9686706,50.9029893,0 26.9684359,50.9028435,0 26.9681522,50.9026895,0 26.9679906,50.9026006,0 26.9678613,50.9025213,0 26.9676889,50.9024149,0 26.9675094,50.9023062,0 26.9673263,50.9022405,0 26.9671539,50.9021794,0 26.9669205,50.9021114,0 26.9666907,50.9020435,0 26.9664932,50.9019823,0 26.9663172,50.9019076,0 26.9661628,50.9018329,0 26.9659869,50.9017355,0 26.9658827,50.9016789,0 26.9657606,50.9016087,0 26.9656349,50.9015656,0 26.9653477,50.9014660,0 26.9651214,50.9013981,0 26.9647714,50.9012681,0 26.9644718,50.9011560,0 26.9642483,50.9010775,0 26.9640681,50.9010583,0 26.9638945,50.9010380,0 26.9635821,50.9009859,0 26.9632948,50.9009134,0 26.9630147,50.9008341,0 26.9628280,50.9007526,0 26.9625874,50.9006598,0 26.9623253,50.9005624,0 26.9620380,50.9004854,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314979<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5215839,50.9234861,0 26.5216800,50.9235052,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314980<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5214254,50.9239250,0 26.5213495,50.9239172,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314988<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5217844,50.9235449,0 26.5216800,50.9235052,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314989<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5217301,50.9237547,0 26.5216179,50.9237643,0 26.5215361,50.9238353,0 26.5214254,50.9239250,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314990<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5212139,50.9240222,0 26.5212699,50.9239847,0 26.5213495,50.9239172,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 369314991<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: bad<br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5213689,50.9235958,0 26.5215689,50.9234963,0 26.5215839,50.9234861,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 372521681<br/>highway: path<br/>surface: unpaved<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8104927,50.9544830,0 26.8103082,50.9545666,0 26.8100823,50.9546814,0 26.8098201,50.9547737,0 26.8096414,50.9547528,0 26.8092994,50.9546715,0 26.8089440,50.9545323,0 26.8087022,50.9544734,0 26.8085651,50.9544472,0 26.8084210,50.9544507,0 26.8082795,50.9544741,0 26.8080512,50.9545247,0 26.8076908,50.9545976,0 26.8075690,50.9546502,0 26.8074619,50.9547371,0 26.8072754,50.9549869,0 26.8071550,50.9551733,0 26.8070185,50.9553817,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 372523419<br/>highway: path<br/>surface: concrete<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5510748,51.0941849,0 26.5507799,51.0942375,0 26.5504444,51.0943262,0 26.5502843,51.0943999,0 26.5500690,51.0944579,0 26.5500070,51.0944629,0 26.5499364,51.0944685,0 26.5498686,51.0944746,0 26.5497841,51.0944810,0 26.5496055,51.0944989,0 26.5494223,51.0945172,0 26.5492264,51.0945336,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111572<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8403994,50.9002644,0 26.8402777,50.9002325,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111573<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8404178,50.9002692,0 26.8403994,50.9002644,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111574<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8404758,50.9011098,0 26.8405022,50.9011141,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111575<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8400734,50.9010443,0 26.8404758,50.9011098,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111576<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8400524,50.9010409,0 26.8400734,50.9010443,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 384111577<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.8402777,50.9002325,0 26.8402392,50.9002240,0 26.8401976,50.9002173,0 26.8401583,50.9002116,0 26.8401296,50.9002101,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 397002964<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5148062,50.9849349,0 26.5149539,50.9849345,0 26.5150222,50.9849571,0 26.5151353,50.9849552,0 26.5152228,50.9849537,0 26.5152948,50.9849419,0 26.5155361,50.9849025,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 403347830<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9455683,51.0191762,0 26.9509706,51.0193427,0 26.9559019,51.0194947,0 26.9750930,51.0200863,0 27.0006579,51.0207908,0 27.0008433,51.0207959,0 27.0268533,51.0216966,0 27.0321330,51.0218865,0 27.0378363,51.0220917,0 27.0474189,51.0223138,0 27.0614597,51.0227474,0 27.0697917,51.0229999,0 27.0720901,51.0230695,0 27.0878299,51.0235188,0 27.0926821,51.0236573,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 410247980<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6638591,51.0034672,0 26.6637484,51.0039757,0 26.6637415,51.0043364,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 509780560<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7434493,50.9974970,0 26.7435524,50.9974846,0 26.7435836,50.9974207,0 26.7435309,50.9973091,0 26.7433869,50.9972158,0 26.7431695,50.9972069,0 26.7426828,50.9973193,0 26.7424125,50.9973895,0 26.7421556,50.9975363,0 26.7421192,50.9975912,0 26.7421044,50.9976302,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 590543131<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9710845,50.9552383,0 26.9714583,50.9561661,0 26.9713698,50.9563081,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 590543132<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9713698,50.9563081,0 26.9712539,50.9565932,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 590543133<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9712539,50.9565932,0 26.9713212,50.9570433,0 26.9713736,50.9570622,0 26.9714521,50.9572837,0 26.9714708,50.9573426,0 26.9712090,50.9575382,0 26.9712136,50.9575990,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 591873109<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9660337,50.9505289,0 26.9651271,50.9506297,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 596572978<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9683116,50.9524416,0 26.9684074,50.9524604,0 26.9685055,50.9524633,0 26.9685989,50.9524456,0 26.9686783,50.9524148,0 26.9687366,50.9523750,0 26.9687841,50.9523346,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729313011<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7479361,50.9964826,0 26.7480934,50.9966404,0 26.7482262,50.9967816,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729326951<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7453850,50.9936647,0 26.7456834,50.9938139,0 26.7459976,50.9940543,0 26.7461116,50.9941358,0 26.7461671,50.9941455,0 26.7462041,50.9941358,0 26.7462211,50.9941625,0 26.7464180,50.9944196,0 26.7464598,50.9944577,0 26.7464743,50.9945073,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729373049<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7468631,50.9955131,0 26.7468639,50.9954894,0 26.7468574,50.9954611,0 26.7468346,50.9954073,0 26.7468019,50.9953533,0 26.7463480,50.9948898,0 26.7462736,50.9948442,0 26.7461848,50.9948166,0 26.7460921,50.9948024,0 26.7459960,50.9948052,0 26.7458107,50.9948665,0 26.7457334,50.9949071,0 26.7456692,50.9949564,0 26.7456496,50.9950084,0 26.7456540,50.9950638,0 26.7456855,50.9951527,0 26.7457111,50.9951976,0 26.7457442,50.9952383,0 26.7461338,50.9956080,0 26.7461952,50.9956652,0 26.7462660,50.9957015,0 26.7463480,50.9957293,0 26.7464400,50.9957439,0 26.7465379,50.9957439,0 26.7466204,50.9957261,0 26.7467000,50.9956972,0 26.7467520,50.9956618,0 26.7467943,50.9956236,0 26.7468379,50.9955749,0 26.7468631,50.9955131,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729373050<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7463672,50.9945534,0 26.7463516,50.9946009,0 26.7463480,50.9948898,0 26.7463776,50.9951769,0 26.7463791,50.9952403,0 26.7463780,50.9953055,0 26.7463606,50.9953789,0 26.7462519,50.9954996,0 26.7461338,50.9956080,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729373051<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7467943,50.9956236,0 26.7469071,50.9956248,0 26.7472190,50.9956276,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729373052<br/>highway: path<br/>surface: ground<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469943,50.9959008,0 26.7469390,50.9957624,0 26.7469226,50.9957282,0 26.7469205,50.9956960,0 26.7469194,50.9956625,0 26.7469071,50.9956248,0 26.7468631,50.9955131,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729373053<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7471073,50.9960793,0 26.7470485,50.9960401,0 26.7470407,50.9960353,0 26.7470234,50.9960163,0 26.7469951,50.9959652,0 26.7469850,50.9959224,0 26.7469943,50.9959008,0 26.7473321,50.9957435,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729378000<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7462041,50.9941358,0 26.7464550,50.9940554,0 26.7465223,50.9940643,0 26.7467832,50.9943854,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729378001<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7467956,50.9938546,0 26.7467629,50.9939239,0 26.7467098,50.9939819,0 26.7466320,50.9940108,0 26.7464550,50.9940554,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729450880<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7445564,50.9975686,0 26.7448137,50.9979898,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729450881<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7445564,50.9975686,0 26.7443566,50.9972295,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729451173<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7454536,50.9973458,0 26.7454986,50.9974012,0 26.7455207,50.9974553,0 26.7455575,50.9975621,0 26.7456042,50.9976734,0 26.7456288,50.9977260,0 26.7456828,50.9977683,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729451174<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7461188,50.9972718,0 26.7461940,50.9973224,0 26.7462628,50.9973889,0 26.7463021,50.9974553,0 26.7463264,50.9975264,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729451175<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7474907,50.9984950,0 26.7473695,50.9989253,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729451773<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7461952,50.9956652,0 26.7464515,50.9959360,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 729451774<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7469943,50.9959008,0 26.7468650,50.9959300,0 26.7466881,50.9959787,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 729451775<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7466881,50.9959787,0 26.7465557,50.9959646,0 26.7464970,50.9959536,0 26.7464515,50.9959360,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 730261728<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7407607,50.9934256,0 26.7395620,50.9938916,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 730261729<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7401246,50.9944439,0 26.7395620,50.9938916,0 26.7387628,50.9931069,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 730261730<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7436446,50.9977944,0 26.7435918,50.9977513,0 26.7435396,50.9976583,0 26.7434917,50.9975748,0 26.7434705,50.9975437,0 26.7434559,50.9975255,0 26.7434330,50.9975077,0 26.7434161,50.9975009,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 730261731<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7428816,50.9979717,0 26.7427139,50.9976168,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 730261732<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7446391,50.9979020,0 26.7443889,50.9979600,0 26.7440052,50.9980488,0 26.7435403,50.9981565,0 26.7432153,50.9982317,0 26.7430326,50.9982740,0 26.7429036,50.9983039,0 26.7427654,50.9983359,0 26.7426950,50.9983522,0 26.7424390,50.9984115,0 26.7422941,50.9984456,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 732998351<br/>highway: path<br/>surface: sand<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7514822,50.9825695,0 26.7514823,50.9825370,0 26.7515025,50.9825040,0 26.7515333,50.9824559,0 26.7515856,50.9824154,0 26.7516862,50.9823816,0 26.7518257,50.9823495,0 26.7519329,50.9823149,0 26.7520483,50.9822507,0 26.7522253,50.9821646,0 26.7523259,50.9821106,0 26.7523621,50.9820836,0 26.7524211,50.9820177,0 26.7524493,50.9819493,0 26.7524305,50.9818286,0 26.7523983,50.9817222,0 26.7523688,50.9816403,0 26.7523205,50.9815601,0 26.7522629,50.9814495,0 26.7522240,50.9813836,0 26.7522079,50.9812967,0 26.7522159,50.9811109,0 26.7522173,50.9810341,0 26.7522334,50.9808281,0 26.7522468,50.9806330,0 26.7522562,50.9805621,0 26.7522655,50.9805081,0 26.7522655,50.9804616,0 26.7522508,50.9804321,0 26.7521864,50.9803434,0 26.7520389,50.9802125,0 26.7519262,50.9801450,0 26.7517237,50.9800352,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 735273251<br/>highway: footway<br/>surface: asphalt<br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7482183,50.9944256,0 26.7479760,50.9945104,0 26.7475099,50.9946857,0 26.7468207,50.9949651,0 26.7468099,50.9949725,0 26.7468036,50.9949828,0 26.7468086,50.9949968,0 26.7470741,50.9952993,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 820405816<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7383519,51.0957871,0 26.7381308,51.0954764,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 820405817<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7388183,51.0952743,0 26.7381308,51.0954764,0 26.7380826,51.0954906,0 26.7379935,51.0953710,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 833131214<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7497795,51.0892172,0 26.7505288,51.0903496,0 26.7507326,51.0911246,0 26.7506790,51.0921084,0 26.7484903,51.0940760,0 26.7474925,51.0947498,0 26.7485332,51.0955584,0 26.7500031,51.0963130,0 26.7512584,51.0967644,0 26.7526853,51.0970811,0 26.7534094,51.0974955,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 833131216<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7474335,51.1046655,0 26.7477205,51.1046807,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 833131217<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7472096,51.1046925,0 26.7474335,51.1046655,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 833131218<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7477205,51.1046807,0 26.7479163,51.1045106,0 26.7479888,51.1043388,0 26.7479458,51.1041552,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247714<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7420378,51.1077393,0 26.7420047,51.1079377,0 26.7419699,51.1079646,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247715<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7419350,51.1082644,0 26.7417017,51.1082678,0 26.7415520,51.1081780,0 26.7415438,51.1079546,0 26.7419699,51.1079646,0 26.7419350,51.1082644,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247716<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7417365,51.1077306,0 26.7420378,51.1077393,0 26.7422032,51.1077440,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247717<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7411974,51.1077238,0 26.7417365,51.1077306,0 26.7417419,51.1074510,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247718<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7412404,51.1069559,0 26.7412457,51.1071529,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247719<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7422541,51.1071819,0 26.7417368,51.1071639,0 26.7412457,51.1071529,0 26.7411974,51.1077238,0 26.7411813,51.1078687,0 26.7413396,51.1078754,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859247721<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7417875,51.1069655,0 26.7417368,51.1071639,0 26.7417218,51.1072228,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859293939<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.7255700,50.9733818,0 26.7255092,50.9728358,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859362609<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.6473951,51.0567811,0 26.6472825,51.0565510,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859364783<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5525601,51.0960846,0 26.5524597,51.0961218,0 26.5523887,51.0961841,0 26.5523431,51.0962532,0 26.5523390,51.0963273,0 26.5523458,51.0963888,0 26.5523927,51.0964654,0 26.5524356,51.0965168,0 26.5524732,51.0965867,0 26.5524638,51.0966381,0 26.5524155,51.0967173,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859364784<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5521704,51.0954579,0 26.5521285,51.0956156,0 26.5520695,51.0957116,0 26.5521392,51.0959121,0 26.5521955,51.0959660,0 26.5522277,51.0960536,0 26.5524772,51.0960654,0 26.5525601,51.0960846,0 26.5527239,51.0961227,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>footway</name>
+      <description>osm_id: 859367595<br/>highway: footway<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4556074,51.1156742,0 26.4553329,51.1153570,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974632731<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4720082,50.9162107,0 26.4719983,50.9161655,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974696997<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4867882,50.9420645,0 26.4868945,50.9421509,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974766974<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5330681,51.0208956,0 26.5330572,51.0208261,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974766975<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5332328,51.0208101,0 26.5332041,51.0208965,0 26.5332127,51.0210356,0 26.5332309,51.0211234,0 26.5332665,51.0212942,0 26.5333686,51.0217097,0 26.5334395,51.0219879,0 26.5334735,51.0221235,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974766976<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5333714,51.0211194,0 26.5332835,51.0211212,0 26.5332309,51.0211234,0 26.5331211,51.0211267,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974766977<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5333498,51.0221340,0 26.5334735,51.0221235,0 26.5335387,51.0221164,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974772625<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5492264,51.0945336,0 26.5493448,51.0950869,0 26.5493403,51.0952863,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974772626<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5496055,51.0944989,0 26.5496690,51.0947742,0 26.5497330,51.0950515,0 26.5493448,51.0950869,0 26.5491482,51.0950941,0 26.5490902,51.0950759,0 26.5489919,51.0946607,0 26.5489748,51.0945576,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974776655<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5496690,51.0947742,0 26.5498478,51.0947575,0 26.5498913,51.0947534,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974776662<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5491745,51.0970223,0 26.5493378,51.0968931,0 26.5494654,51.0967762,0 26.5495930,51.0966448,0 26.5496874,51.0965037,0 26.5497334,51.0964156,0 26.5497920,51.0963900,0 26.5499553,51.0963659,0 26.5500523,51.0963163,0 26.5501263,51.0962506,0 26.5501186,51.0961784,0 26.5500864,51.0960396,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 974776665<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.5495930,51.0966448,0 26.5496925,51.0966015,0 26.5499324,51.0965807,0 26.5501084,51.0965710,0 26.5502014,51.0965768,0 26.5502610,51.0965804,0 26.5503467,51.0965857,0 26.5504171,51.0965900,0 26.5504733,51.0965935,0 26.5505403,51.0965919,0 26.5507438,51.0965871,0 26.5509148,51.0965534,0 26.5512796,51.0964541,0 26.5515909,51.0963788,0 26.5517825,51.0962860,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1264219688<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>27.0540560,51.0091573,0 27.0531082,51.0095486,0 27.0527396,51.0097942,0 27.0523817,51.0100603,0 27.0519480,51.0107084,0 27.0515035,51.0109677,0 27.0506902,51.0118955,0 27.0500071,51.0125026,0 27.0489661,51.0128642,0 27.0476975,51.0132258,0 27.0463746,51.0137511,0 27.0451060,51.0140103,0 27.0431867,51.0143377,0 27.0428614,51.0143582,0 27.0420374,51.0141945,0 27.0411591,51.0141126,0 27.0401615,51.0142149,0 27.0391205,51.0145765,0 27.0380688,51.0146925,0 27.0371579,51.0151290,0 27.0365399,51.0151290,0 27.0361495,51.0151086,0 27.0303593,51.0181646,0 27.0283641,51.0194196,0 27.0274858,51.0199789,0 27.0273340,51.0201836,0 27.0274967,51.0203950,0 27.0278436,51.0204769,0 27.0290255,51.0204837,0 27.0298279,51.0206815,0 27.0307496,51.0212885,0 27.0321330,51.0218865,0 27.0330375,51.0222775,0 27.0329616,51.0225299,0 27.0324845,51.0231506,0 27.0324411,51.0233211,0 27.0325387,51.0237371,0 27.0323652,51.0243237,0 27.0318665,51.0246033,0 27.0307713,51.0250125,0 27.0301749,51.0250125,0 27.0295569,51.0250534,0 27.0291557,51.0251625,0 27.0281039,51.0257695,0 27.0263907,51.0260901,0 27.0247208,51.0264583,0 27.0231919,51.0271881,0 27.0220859,51.0276109,0 27.0214462,51.0277337,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1264219701<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9865196,51.0155888,0 26.9870909,51.0158186,0 26.9880808,51.0161339,0 26.9885445,51.0164690,0 26.9889517,51.0167015,0 26.9893151,51.0170641,0 26.9897349,51.0172060,0 26.9921220,51.0179786,0 26.9929052,51.0180298,0 26.9938137,51.0183096,0 26.9945280,51.0185461,0 26.9953237,51.0188023,0 26.9957999,51.0189915,0 26.9961194,51.0191137,0 26.9963826,51.0193344,0 26.9964953,51.0193935,0 26.9968775,51.0195394,0 26.9973850,51.0196655,0 26.9977860,51.0198231,0 26.9986272,51.0199917,0 26.9990239,51.0201550,0 26.9998927,51.0203451,0 27.0004405,51.0205234,0 27.0006579,51.0207908,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1264219705<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.9680388,51.0132934,0 26.9685589,51.0135302,0 26.9696690,51.0143503,0 26.9700138,51.0149046,0 26.9708565,51.0153685,0 26.9710863,51.0158564,0 26.9713065,51.0163625,0 26.9718332,51.0167119,0 26.9730877,51.0173625,0 26.9735665,51.0177541,0 26.9739399,51.0180071,0 26.9743804,51.0181396,0 26.9744858,51.0182299,0 26.9744953,51.0183986,0 26.9741123,51.0190853,0 26.9741123,51.0192359,0 26.9742655,51.0194588,0 26.9750930,51.0200863,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574089<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4534479,50.8943437,0 26.4536894,50.8947407,0 26.4552669,50.8950736,0 26.4561554,50.8956892,0 26.4579908,50.8959484,0 26.4588887,50.8970990,0 26.4602112,50.8993604,0 26.4611754,50.9002969,0 26.4597650,50.9010905,0 26.4524288,50.9006373,0 26.4522483,50.8995676,0 26.4503169,50.8993459,0 26.4486794,50.8990860,0 26.4468860,50.8991945,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574090<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4524288,50.9006373,0 26.4515779,50.9013125,0 26.4512370,50.9026881,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574091<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4611754,50.9002969,0 26.4617114,50.9002251,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574092<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4618066,50.9001950,0 26.4619216,50.9001588,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574093<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4619216,50.9001588,0 26.4619921,50.9001366,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574094<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4617114,50.9002251,0 26.4618066,50.9001950,0</coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark>
+      <name>path</name>
+      <description>osm_id: 1357574095<br/>highway: path<br/>surface: <br/>tracktype: <br/>smoothness: <br/>access: <br/>kind: mapped_path</description>
+      <styleUrl>#mapped_path</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>26.4619921,50.9001366,0 26.4626056,50.8999368,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

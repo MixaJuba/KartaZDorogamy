@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "candidate_new_roads_template",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [26.75700, 51.01900],
+          [26.75800, 51.02000]
+        ]
+      },
+      "properties": {
+        "id": "example-delete-me",
+        "object_type": "candidate_track",
+        "osm_present": "no",
+        "confidence": "medium",
+        "freshness": "unknown",
+        "evidence": "satellite",
+        "date_seen": "",
+        "field_status": "not_checked",
+        "photo": "",
+        "notes": "Template line. Delete before real work."
+      }
+    }
+  ]
+}
+

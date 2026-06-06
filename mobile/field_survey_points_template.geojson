@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "name": "field_survey_points_template",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [26.75754, 51.01953]
+      },
+      "properties": {
+        "id": "example-delete-me",
+        "status": "candidate",
+        "confidence": "medium",
+        "object_type": "forest_track",
+        "osm_present": "unknown",
+        "evidence": "OSM/Copernicus/field",
+        "photo": "",
+        "notes": "Template point. Delete before real survey."
+      }
+    }
+  ]
+}
+
